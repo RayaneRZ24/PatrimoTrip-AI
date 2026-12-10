@@ -1,0 +1,30 @@
+{
+  "status": "sources_acquired_pending_review",
+  "sites": 3,
+  "verified_text_snapshots": 3,
+  "historical_review_complete": false,
+  "application_imported": false,
+  "rows": [
+    {
+      "site_id": "Q1137533",
+      "status": "snapshot_verified",
+      "characters": 17061,
+      "revision_id": 240407324,
+      "reused": false
+    },
+    {
+      "site_id": "Q2465115",
+      "status": "snapshot_verified",
+      "characters": 5250,
+      "revision_id": 240172151,
+      "reused": false
+    },
+    {
+      "site_id": "Q1560540",
+      "status": "snapshot_verified",
+      "characters": 16698,
+      "revision_id": 235542725,
+      "reused": false
+    }
+  ]
+}

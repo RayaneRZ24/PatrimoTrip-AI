@@ -1,0 +1,1545 @@
+{
+  "version": "visual_candidates_v1",
+  "application_enabled": false,
+  "selection_policy": "2 new references, 1 calibration, 2 heldout per site; distinct credited author groups; original seed kept separately",
+  "photos": [
+    {
+      "site_id": "Q1137533",
+      "title": "File:0091 KOUTOUBIA Moschee, Marrakesch (37111435890).jpg",
+      "image": "images/Q1137533-9e861692d2b4.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:0091_KOUTOUBIA_Moschee,_Marrakesch_(37111435890).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/0091_KOUTOUBIA_Moschee%2C_Marrakesch_%2837111435890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_timestamp": "2018-11-14T22:01:40Z",
+      "sha1": "41f2e52701ac0834d04c58d4714e226bc240e031",
+      "sha256": "9e861692d2b4d62f6ae35a6bb7e81ed1eeb84a93af9f91fda9b6c20cdf8a0d52",
+      "bytes": 198446,
+      "width": 600,
+      "height": 900,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "author_html": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.flickr.com/people/111347625@N06\">Heribert Bechen  .. thanks for 2.6 mio. visits</a> from Bergisch Gladbach, Germany",
+      "author_key": "heribert bechen .. thanks for 2.6 mio. visits from bergisch gladbach, germany",
+      "partition": "reference_candidate",
+      "identity_review": "pending_visual_inspection",
+      "acquired_on": "2026-12-03"
+    },
+    {
+      "site_id": "Q1137533",
+      "title": "File:1158 wurde die Koutoubia-Moschee in Marrakesch eröfnet. 01.jpg",
+      "image": "images/Q1137533-344d66b06b01.jpg",
+      "source_page": "https://commons.wikimedia.org/wiki/File:1158_wurde_die_Koutoubia-Moschee_in_Marrakesch_er%C3%B6fnet._01.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/1158_wurde_die_Koutoubia-Moschee_in_Marrakesch_er%C3%B6fnet._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "source_timestamp": "2024-03-08T13:22:58Z",
+      "sha1": "73c6d7a65012dfecdf201f5a6e01b0eca2caea4e",
+      "sha256": "344d66b06b016cd79d9544e11486666c3fb1e5c69d9fddb2d5c05b3eebf51076",
+      "bytes": 2852871,
+      "width": 5906,
+      "height": 2714,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author_html": "<a href=\"//commons.wikimedia.org/wiki/User:Holger_Uwe_Schmitt\" title=\"User:Holger Uwe Schmitt\">Holger Uwe Schmitt</a>",
+      "author_key": "holger uwe schmitt",
+      "partition": "reference_candidate",
+      "identity_review": "pending_visual_inspection",
+      "acquired_on": "2026-12-03"
+    }
+  ],
+  "failures": [
+    {
+      "site_id": "Q1137533",
+      "image": "File:161024Em8565 Marrakech rue Sidi Mimoun (52527567313).jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:20210927 193888Em Arrivée sur Marrakech (51630661452).jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:A Place To Pray (260498733).jpeg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:A01 - Marrakech, Koutoubia.jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:AL KOUTOUBIA.jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Al koutoubia.jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Al kutubiya.jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Alminar kutubiya.jpg",
+      "error": "HTTP Error 429: Too many requests (f061ab2)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arches (49906172853).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arset El Bilk, Marrakesh, Morocco - P6297692.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arset El Bilk, Marrakesh, Morocco - panoramio (1).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arset El Bilk, Marrakesh, Morocco - panoramio (2).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arset El Bilk, Marrakesh, Morocco - panoramio (3).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arset El Bilk, Marrakesh, Morocco - panoramio (5).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Arset El Bilk, Marrakesh, Morocco - panoramio (7).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Blick von den Koutoubia-Gärten auf Moschee und Minarett, Marrakesch - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Cve.jpeg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Day 2 - sunset at the Kutubiyya Mosque, Marrakech, Morocco 2010 - Flickr - ambabheg.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Die Säulenreste gehörten einst zu den Hallen der Buchmacher. - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:El Ksour, Marrakech, Morocco - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Flickr - Tab59 - Le minaret de la Koutoubia à Marrakech.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Go with the crowds (49906687931).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Hercules Brabazon Brabazon - Koutoubia Mosque, Marrakech - B2009.9.125 - Yale Center for British Art.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:IMG-20170130-WA0156.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:IMG-20190924-WA0151.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:IMG-20201010-WA0013.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Islamic memories (49910551801).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Jamaa El Fna (Marrakesch, Marokko) 01.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Jamaa El Fna (Marrakesch, Marokko) 04.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Jami' al-Kutubiyah 2026 number 1.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Jami' al-Kutubiyah 2026 number 2.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Jemaa el-Fnaa Mosque.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Kotobia jamaa.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "image": "File:Kotobia.jpeg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1137533",
+      "error": "Insufficient distinct-author candidates in the first category page",
+      "accepted": 2
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:\"Die Atmosphäre im Bahia Palast ist einzigartig\". 01.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:\"Die Atmosphäre im Bahia Palast ist einzigartig\". 02.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:0020 BAHIA-PALAST, Marrakesch (37068119726).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:A delight to the eye (49924343316).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Arabic arches - Palais Bahia (The Bahia Palace) (7346172438).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Arched doorway.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 006.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 01.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 015.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 09.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 10.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 1190.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 1192.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 1193.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 1374.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace 15.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace Marrakech - library.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace Ornaments, Marrakesh.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace P1050137r (5286771088).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace P4010293 (25935229534).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace, Marrakesh, Morocco, 20250125 1036 7180.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace, Marrakesh, Morocco, 20250125 1038 7181.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia Palace, Marrakesh, Morocco, 藦洛哥 (50390442193).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (01).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (03).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (04).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (05).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (06).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (07).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (08).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (09).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (10).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (11).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (12).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (13).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (15).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (16).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (17).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (18).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (19).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (20).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (21).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (22).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (23).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (24).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "image": "File:Bahia, palác, Marrákeš, 2025 (25).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q2465115",
+      "error": "Insufficient distinct-author candidates in the first category page",
+      "accepted": 0
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0198 MEDERSA ben YOUSSEF (37909294416).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0199 MEDERSA ben YOUSSEF (37931811262).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0200 MEDERSA ben YOUSSEF (37909294096).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0201 MEDERSA ben YOUSSEF (37931811032).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0202 MEDERSA ben YOUSSEF (37909293706).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0204 MEDERSA ben YOUSSEF (24111755058).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0206 MEDERSA ben YOUSSEF (37931810842).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0208 MEDERSA ben YOUSSEF (37931810852).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0209 MEDERSA ben YOUSSEF (37909293406).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0210 MEDERSA ben YOUSSEF (37931810732).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0212 MEDERSA ben YOUSSEF (26187205189).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0214 MEDERSA ben YOUSSEF (37909293116).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0215 MEDERSA ben YOUSSEF (37909292826).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0218 MEDERSA ben YOUSSEF (37931809772).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0219 MEDERSA ben YOUSSEF (37984052131).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0220 MEDERSA ben YOUSSEF (37953845352).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0221 MEDERSA ben YOUSSEF (37984052061).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0222 MEDERSA ben YOUSSEF (26208301189).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0225 MEDERSA ben YOUSSEF (37274950864).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0226 MEDERSA ben YOUSSEF (37953844922).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:0229 MEDERSA ben YOUSSEF (37953842742).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:2016-01-07 09-58-06 ILCE-6000 1345 DxO (24373848100).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:2016-01-07 10-26-54 ILCE-6000 1545 DxO.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:2017-10-honeymoon-64.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ala'7las.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ali ben Youssef Medersa (5038313955).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ali ben Youssef Medersa (5038314689).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ali ben Youssef Medersa (5038929320).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Andalusi basin at Ben Youssef Madrasa DSCF5916.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Architecture interieur de mederssa moulay youssef marrakech.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:At the Ben Yusef madrassa (2192997635).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (01).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (02).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (03).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (04).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (05).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (06).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (07).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (08).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (09).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (10).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (11).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (12).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (13).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (14).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (15).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (16).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (17).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (18).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (20).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (21).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (22).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (23).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (24).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (25).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (26).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (27).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (28).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (29).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (30).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (31).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (32).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (33).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (34).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (35).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (36).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (37).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (38).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (39).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (40).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (41).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (42).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (43).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (44).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Jusufova medresa, Marrákeš, 2025 (45).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa - Red shirt (23200894870).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-05-36 ILCE-6000 DSC01413 (46462792142).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-26-54 ILCE-6000 1545 DxO (46515145101).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-26-54 ILCE-6000 DSC01545 (46515148991).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-27-01 ILCE-6000 DSC01546 (46515149351).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-27-01 ILCE-6000 DSC01547 (46515152581).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-31-40 ILCE-6000 DSC01570 (45791319094).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-35-16 ILCE-6000 DSC01590 (44698084040).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-36-00 ILCE-6000 DSC01596 (32642185088).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-37-34 ILCE-6000 DSC01605 (45601862215).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-38-38 ILCE-6000 DSC01613 (46515273671).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-39-46 ILCE-6000 DSC01618 (44698132130).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-39-48 ILCE-6000 1619 DxO (46515289651).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2016-01-07 10-44-17 ILCE-6000 DSC01622 (46515295301).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2017-10-honeymoon-50 (37835468775).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2017-10-honeymoon-55 (37835455915).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa 2017-10-honeymoon-56 (37835453045).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa DSCF5986.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa DSCF6013.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa DSCF6127.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5087 (18285804156).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5097 (18308359762) (cropped).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5097 (18308359762).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5112 (18308433892).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5125 (18285951946).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5128 (18285967516).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5132 (18124671810).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa IMG 5162 (18313958151).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa ablutions room (washroom) DSCF6039.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa ablutions room (washroom) DSCF6041.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa ablutions room (washroom) DSCF6043.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa ablutions room (washroom) DSCF6044.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa ablutions room (washroom) DSCF6045.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef Madrasa, Marrakech.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Youssef courtyard.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 01.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 02.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 03.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 04.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 05.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 06.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 07.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 08.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 09.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 10.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 11.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 12.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 13.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 14.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 15.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 16.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 17.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 18.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 19.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 20.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben Yusuf habitaciones 21.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben youssed madrasa doors DSCF9370.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben youssef madrasa IMG 5161 (18124702908).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben youssef madrasa decoration detail DSCF9401.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben youssef madrasa entrance DSCF9368.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Ben youssef madrasa mihrab decoration detail DSCF9478.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Benyoussef 04.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Benyoussef 05.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Cedar wood carved balconies at the Ben Youssef Madrassa, Marrakech, Morocco - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Column Madrasa Ibn Yousif.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Cuve andalouse en marbre.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Doorway leading to main courtyard at the Ben Youssef Madrassa, Marrakech, Morocco - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Inscription de fondation de la médersa Ben Youssef.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Les monuments mauresques du Maroc 1921 (147185584) (cropped).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Luis Carlos Barragán Ben Youssef Madrasa 2023 (cropped).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Luis Carlos Barragán Ben Youssef Madrasa 2023.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 02.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 04.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 05.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 06.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 07.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 08.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 09.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf Marrakech 10.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf mezquita. 02.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf mezquita. 03.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf mezquita. 06.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf mezquita. 07.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madrasa ben Yusuf mezquita. 08.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madraza Ben Youssef 01.JPG",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madraza Ben Youssef interior 01.JPG",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madraza Ben Youssef interior 02.JPG",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madraza Ben Youssef interior 03.JPG",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madraza Ben Youssef interior 07.JPG",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Madraza Ben Youssef, Marrakech 04.JPG",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Main courtyard of the Ben Youssef Madrassa, Marrakech, Morocco - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Main entrance to the Ben Youssef Madrassa, Marrakech, Morocco - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Marrakech, Medersa Ben Youssef 05.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Marrakech, Medersa Ben Youssef 06.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Marrakesh Ben Youssef Madrasa courtyard 3.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Medersa Ben Youssef 1.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Medersa Ben Youssef Marrakech.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Medersa Ben Youssef, Marrakech (2847615616).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Medersa Ben Youssef, Marrakech (2847620020).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Medersa Moulay Youssef in Marrakech.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Medina of Marrakesh Medersa Ben Youssef interior detail.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Shrine at the Ben Youssef Madrassa, Marrakech, Morocco - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Shrine marble carvings Ben Youssef Madrassa, Marrakech, Morocco - panoramio (1).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Torbögen in der Medina von Marrakesch. - panoramio.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Vue of the central fountain through the door top in the Ben Youssef Madrasa, Morocco (1).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Wall Detail (5038312411).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Wall Detail (5038312733).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Wall Detail (5038313133).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:Wall Detail (5038313611).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (10243).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (21210).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (21752).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (21973).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (27575).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (30196).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (30199).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (31213).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (37865).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (39257).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (40296).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (47365).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (53583).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (54280).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (56993).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (59073).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (63814).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (72834).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (73148).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (78932).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (80255).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (81078).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (82868).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (83500).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (85668).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (88228).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (88765).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف (89451).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف...jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف..jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:متحف مدرسة ابن يوسف.jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "image": "File:مدرسة ابن يوسف (92989).jpg",
+      "error": "HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)"
+    },
+    {
+      "site_id": "Q1560540",
+      "error": "Insufficient distinct-author candidates in the first category page",
+      "accepted": 0
+    }
+  ],
+  "identity_review_complete": false
+}

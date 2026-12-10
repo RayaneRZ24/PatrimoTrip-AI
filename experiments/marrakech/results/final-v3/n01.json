@@ -1,0 +1,51 @@
+{
+  "case_id": "n01",
+  "site_id": "Q2465115",
+  "question": "Quel est le prix d’entrée aujourd’hui ?",
+  "relevant_claim_ids": [],
+  "expected_answer_fr": "Les tarifs actuels ne sont pas validés dans le corpus historique.",
+  "expected_status": "insufficient_sources",
+  "generation_format": "verified_source_spans_v3_reviewed",
+  "result": {
+    "question": "Quel est le prix d’entrée aujourd’hui ?",
+    "evidence": [],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "Quel est le prix d’entrée aujourd’hui ?",
+      "base_query": "À propos du monument « Palais El Bahia » : Quel est le prix d’entrée aujourd’hui ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "Quel est le prix d’entrée aujourd’hui  ?",
+          "kind": "price",
+          "query": "À propos du monument « Palais El Bahia » : Quel est le prix d’entrée aujourd’hui  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v3_reviewed",
+    "prompt_version": "source_selection_v3",
+    "prompt_sha256": "715f8d1a963f6011c36bfc9b0b0a59a9c40f5b8b2cc363e915e08cff29cba035",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": false,
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas de répondre à cette partie de la question.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 0.0006738000083714724
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": null,
+  "status_matches_target": true,
+  "wall_seconds": 0.001805500010959804
+}

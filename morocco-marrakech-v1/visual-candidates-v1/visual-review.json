@@ -1,0 +1,22 @@
+{
+  "reviews": [
+    {
+      "image": "images/Q1137533-9e861692d2b4.jpg",
+      "sha256": "9e861692d2b4d62f6ae35a6bb7e81ed1eeb84a93af9f91fda9b6c20cdf8a0d52",
+      "review_date": "2026-12-03",
+      "identity_status": "visually_consistent_with_koutoubia_not_independently_authenticated",
+      "note_fr": "Vue de la base et des arcades du minaret.",
+      "application_enabled": false
+    },
+    {
+      "image": "images/Q1137533-344d66b06b01.jpg",
+      "sha256": "344d66b06b016cd79d9544e11486666c3fb1e5c69d9fddb2d5c05b3eebf51076",
+      "review_date": "2026-12-03",
+      "identity_status": "visually_consistent_with_koutoubia_not_independently_authenticated",
+      "note_fr": "Vue large du minaret et de son environnement urbain.",
+      "application_enabled": false
+    }
+  ],
+  "calibration_complete": false,
+  "heldout_complete": false
+}

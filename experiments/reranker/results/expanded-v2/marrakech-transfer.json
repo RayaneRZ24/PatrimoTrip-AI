@@ -1,0 +1,719 @@
+{
+  "dataset": "Marrakech development controls, not used for reranker training; small per-site candidate pools",
+  "checkpoint": "experiments\\reranker\\results\\expanded-v2\\adapted",
+  "queries": 17,
+  "device": "cpu",
+  "methods": {
+    "bm25": {
+      "questions": 17,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.8880855857042845,
+      "mrr_at_10": 0.8647058823529411,
+      "cases": [
+        {
+          "query_id": "b01",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b02",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b03",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b04",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.6309297535714575,
+          "mrr_at_10": 0.5
+        },
+        {
+          "query_id": "b05",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b06",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b07",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.9674679834891693,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y01",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y02",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y01"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y03",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.6309297535714575,
+          "mrr_at_10": 0.5
+        },
+        {
+          "query_id": "y04",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y04",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y01"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y05",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04",
+            "reviewed:Q1560540:2026-12-03:Y01"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.8503449055347546,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k01",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k02",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.6309297535714575,
+          "mrr_at_10": 0.5
+        },
+        {
+          "query_id": "k03",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.38685280723454163,
+          "mrr_at_10": 0.2
+        },
+        {
+          "query_id": "k04",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k05",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        }
+      ]
+    },
+    "original_reranker": {
+      "questions": 17,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9620188700425713,
+      "mrr_at_10": 0.9529411764705882,
+      "cases": [
+        {
+          "query_id": "b01",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b02",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b03",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b04",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b05",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b06",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b07",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.9674679834891693,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y01",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y02",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y03",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y04",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y04",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y05",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k01",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k02",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K01"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k03",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.38685280723454163,
+          "mrr_at_10": 0.2
+        },
+        {
+          "query_id": "k04",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k05",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        }
+      ]
+    },
+    "adapted_reranker": {
+      "questions": 17,
+      "recall_at_5": 1.0,
+      "ndcg_at_5": 0.9620188700425713,
+      "mrr_at_10": 0.9529411764705882,
+      "cases": [
+        {
+          "query_id": "b01",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b02",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b03",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b04",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b05",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b06",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B05",
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "b07",
+          "ranking": [
+            "reviewed:Q2465115:2026-12-03:B03",
+            "reviewed:Q2465115:2026-12-03:B02",
+            "reviewed:Q2465115:2026-12-03:B04",
+            "reviewed:Q2465115:2026-12-03:B01",
+            "reviewed:Q2465115:2026-12-03:B06",
+            "reviewed:Q2465115:2026-12-03:B05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.9674679834891693,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y01",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y02",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y03",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y04",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y04",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "y05",
+          "ranking": [
+            "reviewed:Q1560540:2026-12-03:Y05",
+            "reviewed:Q1560540:2026-12-03:Y01",
+            "reviewed:Q1560540:2026-12-03:Y02",
+            "reviewed:Q1560540:2026-12-03:Y03",
+            "reviewed:Q1560540:2026-12-03:Y04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k01",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k02",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K01"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k03",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K03"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 0.38685280723454163,
+          "mrr_at_10": 0.2
+        },
+        {
+          "query_id": "k04",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K04",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K05"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        },
+        {
+          "query_id": "k05",
+          "ranking": [
+            "reviewed:Q1137533:2026-12-03:K05",
+            "reviewed:Q1137533:2026-12-03:K01",
+            "reviewed:Q1137533:2026-12-03:K03",
+            "reviewed:Q1137533:2026-12-03:K02",
+            "reviewed:Q1137533:2026-12-03:K04"
+          ],
+          "recall_at_5": 1.0,
+          "ndcg_at_5": 1.0,
+          "mrr_at_10": 1.0
+        }
+      ]
+    }
+  },
+  "scoring_seconds": {
+    "original_reranker": 3.306772500043735,
+    "adapted_reranker": 3.1311985999927856
+  },
+  "application_reranker_enabled": false,
+  "judgment_limit": "Known relevant paragraphs, not exhaustive semantic answer quality."
+}

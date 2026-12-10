@@ -1,0 +1,362 @@
+[
+  {
+    "asset_id": "k-t1",
+    "sha256": "4335e5098a09963497d400b8dd62fa2f17111256a29c79599ed90284f6378b4c",
+    "kind": "known",
+    "expected_site_id": "Q1137533",
+    "top3_candidates": [
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "533988a69c20af881968df53435391a8bc11168ecd55ef0a5ef88110aa402572",
+        "cosine_similarity": 0.715158549175426,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "fb03909edec94bdcffe831b06b99547016bfba1c679f844a56a23cb6c98c6f20",
+        "cosine_similarity": 0.26788250987087353,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "8308a93061324877050acbfdfc553f4b80d8373274d921e7991b0ca6d83f73b3",
+        "cosine_similarity": 0.20433591437775564,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": true,
+    "score_gap": 0.44727603930455245,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.09642739999981131,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q1137533",
+      "similarity": 0.715158549175426,
+      "gap": 0.44727603930455245
+    },
+    "proposal_correct": null
+  },
+  {
+    "asset_id": "k-t2",
+    "sha256": "e39bf14721a5ff79d93ae88cbafd12389e11410d81da723e757860dad1eb5fa6",
+    "kind": "known",
+    "expected_site_id": "Q1137533",
+    "top3_candidates": [
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "533988a69c20af881968df53435391a8bc11168ecd55ef0a5ef88110aa402572",
+        "cosine_similarity": 0.8108803431801106,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "fb03909edec94bdcffe831b06b99547016bfba1c679f844a56a23cb6c98c6f20",
+        "cosine_similarity": 0.39147709301739564,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "8308a93061324877050acbfdfc553f4b80d8373274d921e7991b0ca6d83f73b3",
+        "cosine_similarity": 0.22859663290126364,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": true,
+    "score_gap": 0.41940325016271496,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.09299910000027012,
+    "cached": false,
+    "decision": "propose",
+    "proposed_site_id": "Q1137533",
+    "features": {
+      "candidate_site_id": "Q1137533",
+      "similarity": 0.8108803431801106,
+      "gap": 0.41940325016271496
+    },
+    "proposal_correct": true
+  },
+  {
+    "asset_id": "b-t1",
+    "sha256": "23c2f23f7c8ba96a5172d632c3e8f4140e8d4ef1105f80fe7e26062e496608b8",
+    "kind": "known",
+    "expected_site_id": "Q2465115",
+    "top3_candidates": [
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "c536cd499c78ac86a8465661ae9404e5b3dbeb6de6b1bf534fe30dc54eee71f7",
+        "cosine_similarity": 0.5399424322057479,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "c26464bc724220d96b113e3182916844576ab57a6c501b74ca3abec3a9bd7a9a",
+        "cosine_similarity": 0.5272890866468566,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "06df97b7425a39e7f72565438cfc0c974a902d06d746387229632f49dcb65e9e",
+        "cosine_similarity": 0.3292718920251132,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": true,
+    "score_gap": 0.012653345558891305,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.14932779999980994,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q2465115",
+      "similarity": 0.5399424322057479,
+      "gap": 0.012653345558891305
+    },
+    "proposal_correct": null
+  },
+  {
+    "asset_id": "b-t2",
+    "sha256": "9b4feec36830e7ccc9fdbbcd309a2dd8061cca8a45e4e40266668e24a2757ed2",
+    "kind": "known",
+    "expected_site_id": "Q2465115",
+    "top3_candidates": [
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "c536cd499c78ac86a8465661ae9404e5b3dbeb6de6b1bf534fe30dc54eee71f7",
+        "cosine_similarity": 0.6021251855900852,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "c26464bc724220d96b113e3182916844576ab57a6c501b74ca3abec3a9bd7a9a",
+        "cosine_similarity": 0.3813798927791251,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "06df97b7425a39e7f72565438cfc0c974a902d06d746387229632f49dcb65e9e",
+        "cosine_similarity": 0.24341564890166612,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": true,
+    "score_gap": 0.22074529281096011,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.11220550000007279,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q2465115",
+      "similarity": 0.6021251855900852,
+      "gap": 0.22074529281096011
+    },
+    "proposal_correct": null
+  },
+  {
+    "asset_id": "y-t1",
+    "sha256": "ab54bdb72667e187440af173a7e9be1b899f8775de6ad98805a80b9675c40cbd",
+    "kind": "known",
+    "expected_site_id": "Q1560540",
+    "top3_candidates": [
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "fb03909edec94bdcffe831b06b99547016bfba1c679f844a56a23cb6c98c6f20",
+        "cosine_similarity": 0.8782588734945301,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "c536cd499c78ac86a8465661ae9404e5b3dbeb6de6b1bf534fe30dc54eee71f7",
+        "cosine_similarity": 0.6555162343745898,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "06df97b7425a39e7f72565438cfc0c974a902d06d746387229632f49dcb65e9e",
+        "cosine_similarity": 0.6366255047231305,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": true,
+    "score_gap": 0.2227426391199403,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.08654130000013538,
+    "cached": false,
+    "decision": "propose",
+    "proposed_site_id": "Q1560540",
+    "features": {
+      "candidate_site_id": "Q1560540",
+      "similarity": 0.8782588734945301,
+      "gap": 0.2227426391199403
+    },
+    "proposal_correct": true
+  },
+  {
+    "asset_id": "y-t2",
+    "sha256": "6007c4c4c0d0946f536d1c2d2201cbaa6d2c3e6507f26fd12ab3035da47c4688",
+    "kind": "known",
+    "expected_site_id": "Q1560540",
+    "top3_candidates": [
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "d59084b29459ac7f3b5f06b8cc672741696051e568659f1420397c129a50dfb1",
+        "cosine_similarity": 0.4620436234786779,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "8308a93061324877050acbfdfc553f4b80d8373274d921e7991b0ca6d83f73b3",
+        "cosine_similarity": 0.3366418185592666,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "533988a69c20af881968df53435391a8bc11168ecd55ef0a5ef88110aa402572",
+        "cosine_similarity": 0.09132882499015894,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": true,
+    "score_gap": 0.12540180491941127,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.09434559999999692,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q1560540",
+      "similarity": 0.4620436234786779,
+      "gap": 0.12540180491941127
+    },
+    "proposal_correct": null
+  },
+  {
+    "asset_id": "o-t1",
+    "sha256": "8c42a289b2543e8c1ae79d3736a8d5f28b1c5321affe8d9ea977867e8fd17eef",
+    "kind": "outside",
+    "expected_site_id": "unknown",
+    "top3_candidates": [
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "c536cd499c78ac86a8465661ae9404e5b3dbeb6de6b1bf534fe30dc54eee71f7",
+        "cosine_similarity": 0.13003719353623427,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "06df97b7425a39e7f72565438cfc0c974a902d06d746387229632f49dcb65e9e",
+        "cosine_similarity": 0.089778536287406,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "fb03909edec94bdcffe831b06b99547016bfba1c679f844a56a23cb6c98c6f20",
+        "cosine_similarity": 0.05164473350388455,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": null,
+    "score_gap": 0.04025865724882828,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.11305839999977252,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q2465115",
+      "similarity": 0.13003719353623427,
+      "gap": 0.04025865724882828
+    },
+    "proposal_correct": null
+  },
+  {
+    "asset_id": "o-t2",
+    "sha256": "a912826447e5e7f14b17ae92347db21986dfd29abc5ca9ef0d749295b7912d14",
+    "kind": "outside",
+    "expected_site_id": "unknown",
+    "top3_candidates": [
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "06df97b7425a39e7f72565438cfc0c974a902d06d746387229632f49dcb65e9e",
+        "cosine_similarity": 0.5045512357833856,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "fb03909edec94bdcffe831b06b99547016bfba1c679f844a56a23cb6c98c6f20",
+        "cosine_similarity": 0.4679453956848294,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "c536cd499c78ac86a8465661ae9404e5b3dbeb6de6b1bf534fe30dc54eee71f7",
+        "cosine_similarity": 0.3221466715021557,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": null,
+    "score_gap": 0.036605840098556164,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.08010509999985516,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q1137533",
+      "similarity": 0.5045512357833856,
+      "gap": 0.036605840098556164
+    },
+    "proposal_correct": null
+  },
+  {
+    "asset_id": "o-t3",
+    "sha256": "ea4ca482e2fc5db6d2e70715bbc5b8dcf29b2ac8541ce27d7cca3ee1b584b15c",
+    "kind": "outside",
+    "expected_site_id": "unknown",
+    "top3_candidates": [
+      {
+        "site_id": "Q1560540",
+        "reference_sha256": "c26464bc724220d96b113e3182916844576ab57a6c501b74ca3abec3a9bd7a9a",
+        "cosine_similarity": 0.5042061833160885,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q1137533",
+        "reference_sha256": "06df97b7425a39e7f72565438cfc0c974a902d06d746387229632f49dcb65e9e",
+        "cosine_similarity": 0.4586358000459653,
+        "references_for_site": 3
+      },
+      {
+        "site_id": "Q2465115",
+        "reference_sha256": "8308a93061324877050acbfdfc553f4b80d8373274d921e7991b0ca6d83f73b3",
+        "cosine_similarity": 0.42813188405127245,
+        "references_for_site": 3
+      }
+    ],
+    "top1_exact": null,
+    "score_gap": 0.04557038327012314,
+    "identity_confirmed": false,
+    "outside_detection": "not_implemented",
+    "seconds": 0.0945848000001206,
+    "cached": false,
+    "decision": "abstain",
+    "proposed_site_id": null,
+    "features": {
+      "candidate_site_id": "Q1560540",
+      "similarity": 0.5042061833160885,
+      "gap": 0.04557038327012314
+    },
+    "proposal_correct": null
+  }
+]

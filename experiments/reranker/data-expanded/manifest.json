@@ -1,0 +1,67 @@
+{
+  "monument_splits": {
+    "train": [
+      "Q243",
+      "Q1075988",
+      "Q64436",
+      "Q28785",
+      "Q188977",
+      "Q189503"
+    ],
+    "validation": [
+      "Q2981",
+      "Q187840"
+    ],
+    "test": [
+      "Q188856",
+      "Q193193"
+    ]
+  },
+  "label_origin": "Existing partial evidence annotations, checked for exact source containment",
+  "negative_policy": "Passages about different monuments in the SAME split; lexical mining during training",
+  "limitations": "Small development-derived pilot; not an independent project benchmark and not 800 manually verified triplets.",
+  "marrakech_in_training": false,
+  "splits": {
+    "train": {
+      "questions": 18,
+      "passages": 329,
+      "documents": [
+        "datatourisme:3cd5d9f8ed9644f2:152db03744da36e2",
+        "datatourisme:a5058890df25cd32:de68002fc8fefae6",
+        "datatourisme:c73b631ca9cdb8e3:1eafb7006395722d",
+        "datatourisme:dc554a534dcdc936:2515d9490805da20",
+        "datatourisme:e588dea3d72e620f:efca4e892f059301",
+        "merimee:PA00085992:d68ee3261ecc70f4",
+        "merimee:PA00088714:cfa7455f0b82cd03",
+        "merimee:PA00088801:5df665bb531e6399",
+        "merimee:PA00088804:72c19e0fbcaad129",
+        "merimee:PA00088880:233958ef1716412c",
+        "merimee:PA75180004:7b2339fb8cf1f3f7",
+        "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "wikipedia:Q64436:240166169:346820cdc4fcb8cf"
+      ]
+    },
+    "validation": {
+      "questions": 6,
+      "passages": 6,
+      "documents": [
+        "wikipedia:Q187840:240044545:eb71ac515abf7e2e",
+        "wikipedia:Q2981:240334275:1d0527fcc44fd932"
+      ]
+    },
+    "test": {
+      "questions": 6,
+      "passages": 4,
+      "documents": [
+        "wikipedia:Q188856:239973087:dfe044f7402c12fa",
+        "wikipedia:Q193193:240331382:23f3eb82e979ef85"
+      ]
+    }
+  },
+  "expanded_train_negatives": true,
+  "relevance_limit": "Positive facts retain exact known evidence. Cross-monument negatives are generated and filtered automatically, not independently reviewed pair by pair."
+}

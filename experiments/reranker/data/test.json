@@ -1,0 +1,101 @@
+{
+  "split": "test",
+  "monuments": [
+    "Q188856",
+    "Q193193"
+  ],
+  "candidates": [
+    {
+      "passage_id": "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+      "document_id": "wikipedia:Q188856:239973087:dfe044f7402c12fa",
+      "site_id": "Q188856",
+      "text": "Panthéon (Paris)\nLe Panthéon de Paris est un monument situé dans le 5e arrondissement, servant de nécropole nationale où sont inhumées des personnalités ayant marqué l’histoire de la France.",
+      "original_passage_id": "wikipedia:Q188856:239973087:dfe044f7402c12fa:0-1396",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=239973087",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+      "document_id": "wikipedia:Q188856:239973087:dfe044f7402c12fa",
+      "site_id": "Q188856",
+      "text": "Panthéon (Paris)\nPortant sur son fronton la devise : « Aux grands Hommes, la Patrie reconnaissante », il abrite de nombreuses personnalités.",
+      "original_passage_id": "wikipedia:Q188856:239973087:dfe044f7402c12fa:0-1396",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=239973087",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+      "document_id": "wikipedia:Q193193:240331382:23f3eb82e979ef85",
+      "site_id": "Q193193",
+      "text": "Sainte-Chapelle\nLa Sainte-Chapelle, dite aussi Sainte-Chapelle du Palais, est une chapelle palatine édifiée sur l’île de la Cité, à Paris, à l'emplacement de la chapelle Saint-Nicolas-du-Palais, à la demande de saint Louis afin d’abriter la Sainte Couronne d’épines, un morceau de la Vraie Croix, ainsi que diverses autres reliques de la Passion qu’il avait acquises à partir de 1239.",
+      "original_passage_id": "wikipedia:Q193193:240331382:23f3eb82e979ef85:0-1399",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240331382",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+      "document_id": "wikipedia:Q193193:240331382:23f3eb82e979ef85",
+      "site_id": "Q193193",
+      "text": "Sainte-Chapelle\nElle est la première construite des saintes chapelles, conçue comme une vaste châsse presque entièrement vitrée, et se distingue par l'élégance et la hardiesse de son architecture, qui se manifeste dans une élévation importante et la suppression quasi totale des murs au niveau des fenêtres de la chapelle haute.",
+      "original_passage_id": "wikipedia:Q193193:240331382:23f3eb82e979ef85:0-1399",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240331382",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "Q188856-1",
+      "site_id": "Q188856",
+      "question": "Dans quel arrondissement se trouve le Panthéon de Paris ?",
+      "positive_ids": [
+        "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+      ],
+      "verified_quote": "dans le 5e arrondissement"
+    },
+    {
+      "query_id": "Q188856-2",
+      "site_id": "Q188856",
+      "question": "Quel monument parisien sert de nécropole nationale aux personnalités qui ont marqué la France ?",
+      "positive_ids": [
+        "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+      ],
+      "verified_quote": "servant de nécropole nationale"
+    },
+    {
+      "query_id": "Q188856-3",
+      "site_id": "Q188856",
+      "question": "Quel monument porte la devise Aux grands Hommes, la Patrie reconnaissante ?",
+      "positive_ids": [
+        "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62"
+      ],
+      "verified_quote": "Aux grands Hommes, la Patrie reconnaissante"
+    },
+    {
+      "query_id": "Q193193-1",
+      "site_id": "Q193193",
+      "question": "Pourquoi saint Louis a-t-il fait construire la Sainte-Chapelle ?",
+      "positive_ids": [
+        "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146"
+      ],
+      "verified_quote": "afin d’abriter la Sainte Couronne d’épines"
+    },
+    {
+      "query_id": "Q193193-2",
+      "site_id": "Q193193",
+      "question": "Quelle chapelle palatine presque entièrement vitrée devait abriter des reliques de la Passion ?",
+      "positive_ids": [
+        "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+      ],
+      "verified_quote": "conçue comme une vaste châsse presque entièrement vitrée"
+    },
+    {
+      "query_id": "Q193193-3",
+      "site_id": "Q193193",
+      "question": "À la demande de quel roi a été édifiée la chapelle palatine sur l'île de la Cité ?",
+      "positive_ids": [
+        "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146"
+      ],
+      "verified_quote": "à la demande de saint Louis"
+    }
+  ]
+}

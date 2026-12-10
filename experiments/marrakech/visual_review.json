@@ -1,0 +1,14 @@
+{
+  "review_date": "2026-12-03",
+  "scope": "Comparaison visuelle des 24 aperçus avec les légendes Commons et les références initiales, avant le calcul de scores. Les détails intérieurs dépendent aussi de leur attribution Commons.",
+  "images": {
+    "k-r1":"Minaret vu depuis le jardin", "k-r2":"Arcade au pied du minaret", "k-r3":"Minaret dans une vue panoramique urbaine",
+    "k-c1":"Minaret vu de la rue", "k-t1":"Silhouette du minaret au coucher du soleil", "k-t2":"Minaret et place en plein jour",
+    "b-r1":"Grande cour et fontaine", "b-r2":"Panneau décoratif du palais", "b-r3":"Cour intérieure étroite",
+    "b-c1":"Panneau décoratif vu de plus loin", "b-t1":"Couloir vu depuis une porte", "b-t2":"Enfilade d’arcades et sol de zellige",
+    "y-r1":"Cour principale avec bassin", "y-r2":"Cour et bassin sous un autre angle", "y-r3":"Boiserie et arcades intérieures",
+    "y-c1":"Détail du plafond", "y-t1":"Cour principale cadrée par une arcade", "y-t2":"Détail du plafond de bois",
+    "o-c1":"Minaret de la mosquée de la Kasbah", "o-c2":"Ruines et jardins du palais El Badi", "o-c3":"Minaret de la mosquée Ben Youssef, distincte de la médersa",
+    "o-t1":"Tuiles de la mosquée Mouassine", "o-t2":"Bassin du palais El Badi", "o-t3":"Détail du minaret de la mosquée de la Kasbah"
+  }
+}

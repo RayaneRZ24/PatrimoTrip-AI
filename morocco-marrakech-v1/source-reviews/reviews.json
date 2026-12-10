@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-03",
+  "application_imported": false,
+  "default_policy": "exclude_unlisted_passages",
+  "historical_scope": "noyau de faits historiques sélectionnés ; revue terminée pour cette sélection avec questions ouvertes",
+  "sources_file": "sources.json",
+  "sites": [
+    {
+      "site_id": "Q2465115",
+      "title": "Palais de la Bahia",
+      "review_date": "2026-12-03",
+      "scope": "Lecture de l’instantané complet ; sélection limitée aux faits indiqués. Les autres passages ne sont pas activés.",
+      "claims": [
+        {
+          "claim_id": "B01",
+          "decision": "retain",
+          "facet": "period",
+          "editorial_text_fr": "Le noyau ancien du Palais de la Bahia est associé à Si Moussa au XIXe siècle. Une partie de ce premier ensemble est datée de 1866–1867 par les inscriptions rapportées ; cette date ne couvre pas tous les agrandissements ultérieurs.",
+          "source_excerpt": "Le jardin est flanqué à l’est et à l’ouest par deux grandes salles avec une excellente décoration et une inscription qui date leur construction à 1866-67.",
+          "evidence": [
+            {
+              "source_id": "S-B-ARC",
+              "locator": "Dar Si Moussa, inscriptions datées de 1867"
+            },
+            {
+              "source_id": "S-B-RAP",
+              "locator": "p. 16, Historique"
+            }
+          ],
+          "rationale_fr": "Séparer noyau ancien et ensemble final ; ne pas appliquer rétrospectivement le règne d’Hassan Ier à 1866."
+        },
+        {
+          "claim_id": "B02",
+          "decision": "retain",
+          "facet": "patron",
+          "editorial_text_fr": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+          "source_excerpt": "Durant son règne, Ahmed ben Moussa fait agrandir la partie sud de ce palais officiel,",
+          "evidence": [
+            {
+              "source_id": "S-B-MC",
+              "locator": "Description, deuxième campagne"
+            },
+            {
+              "source_id": "S-B-ARC",
+              "locator": "deuxième phase"
+            },
+            {
+              "source_id": "S-B-RAP",
+              "locator": "p. 16, à partir de 1894, six années"
+            }
+          ],
+          "rationale_fr": "Le vizir et régent est un commanditaire. Éviter de dire qu’il est le sultan ou l’architecte."
+        },
+        {
+          "claim_id": "B03",
+          "decision": "retain",
+          "facet": "architect",
+          "editorial_text_fr": "L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa.",
+          "source_excerpt": "On attribue à l'architecte Si Mohammed El Mekki (1857-1926), élève du capitaine Erckman, chef de la mission française à Marrakech, l'essentiel des travaux.",
+          "evidence": [
+            {
+              "source_id": "S-B-MJCC",
+              "locator": "Palais Bahia"
+            },
+            {
+              "source_id": "S-B-RAP",
+              "locator": "p. 16, travaux à partir de 1894"
+            },
+            {
+              "source_id": "S-B-ARC",
+              "locator": "major apartments of the additions"
+            }
+          ],
+          "rationale_fr": "L’attribution wiki à la première campagne est mise en attente ; la biographie 1857 rend une conception de 1866 par cet architecte problématique. Les variantes de nom restent attribuées à leurs sources."
+        },
+        {
+          "claim_id": "B04",
+          "decision": "retain",
+          "facet": "purpose",
+          "editorial_text_fr": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+          "source_excerpt": "Durant son règne, Ahmed ben Moussa fait agrandir la partie sud de ce palais officiel, où il réside",
+          "evidence": [
+            {
+              "source_id": "S-B-ARC",
+              "locator": "Dar Si Moussa ; Ba Ahmed ; apartments"
+            },
+            {
+              "source_id": "S-B-MC",
+              "locator": "Description, résidence et salons"
+            }
+          ],
+          "rationale_fr": "Synthèse fonctionnelle des sources ; aucun récit amoureux, décompte de concubines ou détail privé n’est nécessaire à cette réponse."
+        },
+        {
+          "claim_id": "B05",
+          "decision": "retain_qualified",
+          "facet": "area",
+          "editorial_text_fr": "Le rapport marocain de restauration de novembre 2025 indique, pour le Palais de la Bahia, une superficie de 8 hectares dont 37 000 m² couverts. La portée des 8 000 m² cités ailleurs dans l’instantané Wikipédia reste non établie ; il ne faut pas assimiler les deux chiffres à une même surface mesurée.",
+          "source_excerpt": "Le palais est étendu sur près de huit hectares, avec mosquée, mausolée, hammam, harem, écuries...",
+          "evidence": [
+            {
+              "source_id": "S-B-RAP",
+              "locator": "p. 16, Superficie"
+            },
+            {
+              "source_id": "S-B-MC",
+              "locator": "Description, ensemble"
+            }
+          ],
+          "rationale_fr": "8 ha équivalent à 80 000 m². L’idée que 8 000 m² mesurerait le seul noyau ancien n’est pas démontrée et ne doit pas devenir une explication inventée."
+        },
+        {
+          "claim_id": "B06",
+          "decision": "retain",
+          "facet": "architecture",
+          "editorial_text_fr": "Le Palais de la Bahia réunit des cours, des jardins et des salles aux décors de zellige, de stuc et de bois travaillé. Le développement par ajouts successifs explique son organisation irrégulière.",
+          "source_excerpt": "des bâtiments hétéroclites, plusieurs fois modifiés au cours du temps, organisés autour de nombreuses cours, patios",
+          "evidence": [
+            {
+              "source_id": "S-B-ARC",
+              "locator": "additive nature, irregular plan, materials"
+            },
+            {
+              "source_id": "S-B-MJCC",
+              "locator": "suite de cours, jardins, salons"
+            },
+            {
+              "source_id": "S-B-MC",
+              "locator": "décors"
+            }
+          ],
+          "rationale_fr": "Description générale recoupée. Dimensions précises des cours, nombre de pièces, premiers vitraux et essences particulières restent exclus."
+        }
+      ],
+      "section_decisions": [
+        {
+          "section": "Introduction et Vizir Si Moussa",
+          "decision": "partial",
+          "note": "Conserver le XIXe siècle et le noyau ancien. Exclure l’attribution de la première campagne à El Mekki et le rattachement de 1866 au règne d’Hassan Ier. Formation auprès d’Erckman non recoupée."
+        },
+        {
+          "section": "Vizir Ahmed ben Moussa",
+          "decision": "partial",
+          "note": "Conserver la seconde campagne et la fonction résidentielle. Mettre en attente chiffres de famille, étymologie amoureuse, rôle de Zniber, pillage et installations électriques faute de contrôle ciblé."
+        },
+        {
+          "section": "Description",
+          "decision": "partial",
+          "note": "Conserver organisation et matériaux généraux ; qualifier surface avec source. Dimensions de cour contradictoires entre fiches ; suspendre les chiffres."
+        },
+        {
+          "section": "Au cinéma, Bibliographie, Voir aussi, Liens externes",
+          "decision": "not_indexed",
+          "note": "Pistes et compléments, hors noyau de questions historiques. La bibliographie listée n’est pas présentée comme lue."
+        },
+        {
+          "section": "Informations de visite et usage actuel",
+          "decision": "not_indexed",
+          "note": "Horaires, tarifs, accès privé et statut muséal actuel ne sont pas validés par l’histoire collectée."
+        }
+      ]
+    },
+    {
+      "site_id": "Q1560540",
+      "title": "Médersa Ben Youssef",
+      "review_date": "2026-12-03",
+      "scope": "Lecture de l’instantané complet ; sélection limitée aux faits indiqués. Les autres passages ne sont pas activés.",
+      "claims": [
+        {
+          "claim_id": "Y01",
+          "decision": "retain",
+          "facet": "period_patron",
+          "editorial_text_fr": "L’édifice saadien de la Médersa Ben Youssef est daté de 1564–1565 et associé au sultan Abdallah el-Ghalib comme commanditaire. Le souverain n’est pas identifié comme un architecte individuel.",
+          "source_excerpt": "Elle est reconstruite et inaugurée en l'an 972 de l'Hégire, 1564-65 AD, par le sultan saadien Abdallah el-Ghalib Billah.",
+          "evidence": [
+            {
+              "source_id": "S-Y-HOME",
+              "locator": "A propos"
+            },
+            {
+              "source_id": "S-Y-ARC",
+              "locator": "Events : 1564-65/972 AH ; patron"
+            },
+            {
+              "source_id": "S-Y-HAB",
+              "locator": "dernier paragraphe"
+            }
+          ],
+          "rationale_fr": "Distinguer l’édifice saadien d’un éventuel établissement antérieur ; la différence entre agrandissement et reconstruction intégrale n’est pas tranchée ici."
+        },
+        {
+          "claim_id": "Y02",
+          "decision": "retain",
+          "facet": "purpose",
+          "editorial_text_fr": "La Médersa Ben Youssef servait à accueillir et à héberger des étudiants, notamment pour les études religieuses. Elle comprend des chambres d’étudiants et une salle de prière.",
+          "source_excerpt": "La médersa fut durant quatre siècles un foyer d'accueil pour les étudiants dans diverses sciences, notamment en théologie.",
+          "evidence": [
+            {
+              "source_id": "S-Y-HOME",
+              "locator": "chambres autrefois utilisées pour loger les étudiants"
+            },
+            {
+              "source_id": "S-Y-ARCH",
+              "locator": "salle de prière et patio"
+            },
+            {
+              "source_id": "S-Y-ARC",
+              "locator": "student cells and prayer hall"
+            }
+          ],
+          "rationale_fr": "Ne pas déduire de l’histoire générale des médersas un programme local complet de médecine, physique ou chimie."
+        },
+        {
+          "claim_id": "Y03",
+          "decision": "retain",
+          "facet": "architecture",
+          "editorial_text_fr": "Les décors de la Médersa Ben Youssef associent notamment zellige, plâtre sculpté et bois de cèdre travaillé. Ils ornent les espaces autour du patio et la salle de prière.",
+          "source_excerpt": "Le bois est très présent dans la médersa.",
+          "evidence": [
+            {
+              "source_id": "S-Y-ARCH",
+              "locator": "Bois sculpté, Zellige, Plâtre sculpté et Plan"
+            }
+          ],
+          "rationale_fr": "La provenance de chaque matériau, sa recette et ses dimensions ne sont pas déduites de cette description générale."
+        },
+        {
+          "claim_id": "Y04",
+          "decision": "retain_qualified",
+          "facet": "capacity",
+          "editorial_text_fr": "Les sources consultées divergent sur le nombre de chambres de la Médersa Ben Youssef. Le pilote ne retient pas de décompte exact ni de capacité certaine d’accueil des étudiants.",
+          "source_excerpt": "Elle disposait de 132 chambres destinées aux étudiants non originaires de Marrakech.",
+          "evidence": [
+            {
+              "source_id": "S-Y-HOME",
+              "locator": "compteur : 134 chambres"
+            },
+            {
+              "source_id": "S-Y-ARC",
+              "locator": "environ une centaine de chambres dans la description"
+            }
+          ],
+          "rationale_fr": "Wikipédia indique 132, le site du monument 134 et d’autres inventaires des comptes différents. Une capacité de 900 reste à expertiser. Aucun des nombres ne devient un fait certain du corpus."
+        },
+        {
+          "claim_id": "Y05",
+          "decision": "retain_qualified",
+          "facet": "origin",
+          "editorial_text_fr": "L’origine du nom Ben Youssef et la fondation précise d’une médersa antérieure à l’édifice saadien restent à recouper dans ce pilote. Le nom du monument ne suffit pas à attribuer sa construction à Ali Ben Youssef.",
+          "source_excerpt": "Le nom Ben Youssef vient de celui du sultan almoravide Ali Ben Youssef.",
+          "evidence": [
+            {
+              "source_id": "S-Y-ARC",
+              "locator": "introduction, attribution wattasside divergente"
+            },
+            {
+              "source_id": "S-Y-HOME",
+              "locator": "construction saadienne"
+            }
+          ],
+          "rationale_fr": "Divergence nette avec l’entrée Archnet ; ne pas valider automatiquement la fondation vers 1350 par Abu al-Hasan. Revenir à Triki/Dovifat, Terrasse ou étude spécialisée avant d’indexer cette origine."
+        }
+      ],
+      "section_decisions": [
+        {
+          "section": "Introduction et Histoire de la médersa Ben Youssef",
+          "decision": "partial",
+          "note": "Conserver le patronage et la période saadienne ; réserve sur le nombre de chambres, le nom, l’origine mérinide et le degré de reconstruction."
+        },
+        {
+          "section": "Les médersas et Le taleb",
+          "decision": "partial",
+          "note": "Conserver la fonction générale d’études et d’hébergement. Exclure les âges successifs, cursus détaillés, prises en charge et activités commerciales présentés sans recoupement local."
+        },
+        {
+          "section": "Description générale, Matériaux et Décors",
+          "decision": "partial",
+          "note": "Conserver les matériaux généraux et les espaces. Exclure les nombres de petites cours, dimensions, capacités, provenance des marbres et plâtres, techniques de fabrication non vérifiées."
+        },
+        {
+          "section": "Cuve andalouse en marbre",
+          "decision": "hold",
+          "note": "Ne pas confondre date de la cuve et date du bâtiment. Itinéraire de transfert et datation précise non arbitrés ; le site du monument affirme un transfert par Youssef Ben Tachfine, l’instantané reste hypothétique."
+        },
+        {
+          "section": "Inscriptions",
+          "decision": "context_only",
+          "note": "L’instantané rapporte 972 AH et un patronage d’Abdallah. La traduction exacte n’a pas été contrôlée sur l’inscription ; ne pas attribuer une traduction wiki au monument comme transcription certifiée."
+        },
+        {
+          "section": "Classement et Restauration",
+          "decision": "hold",
+          "note": "UNESCO inscrit la médina en 1985, pas un bien autonome Ben Youssef. Dahir de 1916, convention de 1999 et restauration de 2017–2022 demandent des pièces ciblées avant indexation."
+        },
+        {
+          "section": "Visite, Références et Bibliographie",
+          "decision": "not_indexed",
+          "note": "Pas de généralisation sur l’accès à toutes les mosquées du Maroc. Bibliographie conservée comme piste, non comme source directement lue."
+        }
+      ]
+    },
+    {
+      "site_id": "Q1137533",
+      "title": "Mosquée Koutoubia",
+      "review_date": "2026-12-03",
+      "scope": "Lecture de l’instantané complet ; sélection limitée aux faits indiqués. Les autres passages ne sont pas activés.",
+      "claims": [
+        {
+          "claim_id": "K01",
+          "decision": "retain_qualified",
+          "facet": "period_patron",
+          "editorial_text_fr": "Selon la reconstitution d’Abbey Stockstill publiée en 2018, le premier chantier de la Koutoubia commence en 1147 sous le patronage d’Abdelmoumen. La Koutoubia est un complexe religieux almohade du XIIe siècle.",
+          "source_excerpt": "Elle est la plus grande mosquée de la ville.",
+          "evidence": [
+            {
+              "source_id": "S-K-STOCK",
+              "locator": "pp. 65–66"
+            }
+          ],
+          "rationale_fr": "L’introduction de Wikipédia et le début de l’historique donnent plusieurs dates incompatibles. Retenir la chronologie attribuée à l’autrice ; exclure 1146 et une fondation de l’actuelle mosquée vers 1199."
+        },
+        {
+          "claim_id": "K02",
+          "decision": "retain_qualified",
+          "facet": "completion",
+          "editorial_text_fr": "Dans la chronologie approximative proposée par Stockstill, une seconde salle de la Koutoubia s’ajoute une dizaine d’années après la première. Les dates exactes d’achèvement ne sont pas établies.",
+          "source_excerpt": "Les dates de construction de la deuxième mosquée ne sont pas non plus fermement établies.",
+          "evidence": [
+            {
+              "source_id": "S-K-STOCK",
+              "locator": "p. 66"
+            }
+          ],
+          "rationale_fr": "Ne pas convertir 1157 ou 1162 en dates certaines. La datation de fin du minaret reste hors corpus."
+        },
+        {
+          "claim_id": "K03",
+          "decision": "retain_qualified",
+          "facet": "coexistence",
+          "editorial_text_fr": "Stockstill rapporte des indices de coexistence matérielle des deux salles de la Koutoubia au moins jusqu’au XVIIe siècle. Cela ne suffit pas à affirmer qu’elles fonctionnaient alors simultanément comme deux mosquées de prière.",
+          "source_excerpt": "Les chercheurs pensent que les deux mosquées ont probablement coexisté pendant un certain temps formant ainsi une seule grande mosquée.",
+          "evidence": [
+            {
+              "source_id": "S-K-STOCK",
+              "locator": "p. 73"
+            }
+          ],
+          "rationale_fr": "Exclure les formulations de démolition immédiate. Préserver la distinction entre existence des structures et usages rituels."
+        },
+        {
+          "claim_id": "K04",
+          "decision": "retain_qualified",
+          "facet": "purpose",
+          "editorial_text_fr": "La Koutoubia a une fonction de mosquée de prière collective liée au pouvoir almohade. L’ajout d’une seconde salle et son orientation ont des explications discutées ; une simple erreur de direction corrigée n’est pas retenue comme cause certaine.",
+          "source_excerpt": "La raison de cette décision est obscure.",
+          "evidence": [
+            {
+              "source_id": "S-K-STOCK",
+              "locator": "pp. 65–67 ; discussion p. 73"
+            }
+          ],
+          "rationale_fr": "Le contexte religieux et politique est documenté, sans arbitrer les hypothèses comme un consensus."
+        },
+        {
+          "claim_id": "K05",
+          "decision": "retain_qualified",
+          "facet": "architect",
+          "editorial_text_fr": "Le corpus revu n’établit pas le nom d’un architecte individuel de la Koutoubia, ni la date exacte d’achèvement de son minaret. Abdelmoumen est identifié comme commanditaire dans la chronologie retenue.",
+          "source_excerpt": "Le célèbre minaret de la mosquée n'est pas non plus daté avec certitude.",
+          "evidence": [
+            {
+              "source_id": "S-K-STOCK",
+              "locator": "pp. 65–66 ; limites de la revue héritée"
+            }
+          ],
+          "rationale_fr": "Ne pas substituer commanditaire, fils, successeur ou restaurateur au nom d’un architecte."
+        }
+      ],
+      "section_decisions": [
+        {
+          "section": "Introduction et Contexte historique",
+          "decision": "partial",
+          "note": "Conserver identité, fonction et période ; chronologie corrigée par synthèse attribuée."
+        },
+        {
+          "section": "Une première mosquée et Une seconde mosquée",
+          "decision": "partial",
+          "note": "Exclure début 1146, démolition immédiate et filiation attribuant al-Mansour comme fils d’Abdelmoumen ; retenir incertitudes et coexistence avec source."
+        },
+        {
+          "section": "Orientation vers la qibla",
+          "decision": "partial",
+          "note": "Une question discutée ; ne pas certifier les mesures angulaires ni une simple erreur comme cause unique."
+        },
+        {
+          "section": "Koutoubia aujourd’hui, Séisme, Description et Minbar",
+          "decision": "hold",
+          "note": "Relecture de l’instantané complet, mais pas de validation externe exhaustive : hauteurs, 1196, capacité, nombres d’orbes, provenance et état actuel restent exclus. La description donne trois puis quatre boules, contradiction supplémentaire."
+        },
+        {
+          "section": "Galerie, Références, Voir aussi et Liens externes",
+          "decision": "not_indexed",
+          "note": "Les sections vides de l’extraction ne sont pas des preuves ; aucune inférence à partir d’un titre."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,905 @@
+{
+  "positive_questions_reviewed": 30,
+  "partial_positive_ids": [
+    "Q193193-2"
+  ],
+  "triplets_provenance_and_split_checked": 864,
+  "negative_pairs_reviewed_from_sample": 36,
+  "negative_pairs_without_semantic_review": 828,
+  "triplets_sha256": "21ce5ed338c579d20ac569d643dc3aade11a5ca9f78eacecb5771b44483f7318",
+  "review_sha256": "9226814388ad4b27c15afc0b70469201fb916df16f072bbf3779655a7427ee14",
+  "reviewer": "assistant",
+  "split_overlap_detected": false,
+  "reviewed_pairs": [
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:6769-7468",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nde profondeur. Ce château philippien est situé au centre d'une enceinte rectangulaire presque carrée de 72 et 78 mètres de côté, renforcée de dix tours de défense que l'on franchit par deux portes avec pont-levis situés respectivement au sud et à l'est. Deux bâtiments sont accolés au mur d'enceinte, à l'ouest et au sud de la cour centrale. Les travaux sont terminés en 1202 car un document cite la tour du Louvre à cette date comme construite. Ferrand de Flandre y a été enfermé après la bataille de Bouvines jusqu'en 1227. La tour a aussi servi de prison à Enguerrand de Coucy, en 1256, Guy de Dampierre, en 1304, Louis de Dampierre et Charles le ",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:6769-7468",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Fortifications du Louvre"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q28785:240094093:35120b100a4bf2e5:8550-9947",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa construction de la basilique du Sacré-Cœur est parfois associée aux événements de la Commune de Paris au titre qu'elle aurait été construite pour « expier les crimes des communards ». Aucune inscription ou dédicace dans la basilique ne la relie explicitement aux évènements de la Commune alors que le bâtiment renferme, par ailleurs, de nombreuses inscriptions explicatives sur son origine, les motivations des constructeurs, les étapes de sa construction ou encore son sens spirituel. La construction a commencé après la répression puis l'instauration d'un « ordre moral » promu par les conservateurs dans l'Assemblée nationale de 1871 et des rap",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:8550-9947",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Motif de construction du Sacré-Cœur"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nLa tour Eiffel [tuʁɛfɛl] est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q28785:240094093:35120b100a4bf2e5:22852-23320",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\ngrosse cloche de France. Baptisée la Savoyarde, elle a été fondue à Annecy en 1895 par la fonderie des frères Paccard. Elle mesure trois mètres de diamètre et pèse 18 835 kg. Quant à son support, il pèse 7 380 kg. Le marteau qui la frappe pèse quant à lui 1 200 kg. Symbole nationaliste rappelant l'annexion de la Savoie, elle fut offerte à la basilique par les quatre diocèses de la Savoie, et arriva sur la butte le 16 octobre 1895, ce qui fut un événement parisien.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:22852-23320",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Dimensions de la cloche Savoyarde"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nLa tour Eiffel [tuʁɛfɛl] est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q64436:240166169:346820cdc4fcb8cf:627-1984",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nL'Arc de Triomphe s'élève au centre de la place Charles-de-Gaulle (anciennement place de l'Étoile) dans les 8e, 16e et 17e arrondissements de Paris. Il est situé dans l'axe et à l'extrémité ouest de l'avenue des Champs-Élysées, à 2,2 kilomètres de la place de la Concorde. C'est un tétrapyle haut de 49,54 mètres, large de 44,82 mètres et profond de 22,21 mètres, géré par le Centre des monuments nationaux. La hauteur de la grande voûte est de 29,19 mètres et sa largeur de 14,62 mètres. La petite voûte mesure 18,68 mètres de haut et 8,44 mètres de large. Le monument pèse environ 50 000 tonnes, ou 100 000 tonnes en comptant les fondations, qui de",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:627-1984",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Dimensions de l’Arc de Triomphe"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:14595-15993",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nÀ son retour de captivité en Espagne, François Ier est prié par les États généraux de résider plus souvent à Paris. Le roi ordonne donc aux échevins du Louvre de restaurer le palais de Charles V ruiné pendant la guerre de Cent Ans. Cette demande ne sera cependant suivie d'actes concrets que sur un long terme. François Ier accède au désir des États sans cependant sacrifier son goût pour la chasse : à proximité de la capitale, mais disposant de domaines boisés, il privilégie le château de Madrid et celui de Fontainebleau. La rénovation du Louvre est un signe fort dans ce rapprochement vers Paris. On commence tout d'abord par aménager les abords",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:14595-15993",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Travaux de François Ier au Louvre"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:12701-13212",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nLe château a également une importance capitale en tant que symbole de l’autorité royale. Jusqu’à la Révolution, tous les fiefs dépendant directement du roi sont dits relever de la grosse tour du Louvre, même après la destruction de celle-ci au XVIe siècle, sous François Ier. Le Louvre apparaît donc comme le siège de l’autorité féodale du roi, alors que le palais royal de la Cité, devenu le palais de justice, est le siège de l’aspect souverain de son autorité, dans sa fonction la plus éminente : la justice.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:12701-13212",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Symbole de l’autorité royale au Louvre"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nLe palais du Louvre est un ancien palais royal situé dans le 1er arrondissement de Paris sur la rive droite de la Seine, entre le jardin des Tuileries et l'église Saint-Germain-l'Auxerrois.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q243:240161358:40cc6e9caff43f0e:21604-23000",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\ngagne finalement ce concours, l'autorisant à construire sa tour pour l'Exposition universelle de 1889, juste devant Jules Bourdais qui avait entre-temps, troqué le granit pour le fer. Deux problèmes se posent alors : le système d'ascenseurs qui ne satisfait pas le jury du concours, obligeant Eiffel à changer de fournisseur, et l'emplacement du monument. Au début, il est envisagé de lui faire enjamber la Seine ou de le coller à l'Ancien Palais du Trocadéro, situé à l'emplacement de l'actuel palais de Chaillot, avant finalement de décider de la placer directement sur le Champ-de-Mars, lieu de l'Exposition, et d'en faire une sorte de porte d'ent",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:21604-23000",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Construction de la tour Eiffel"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nLe palais du Louvre est un ancien palais royal situé dans le 1er arrondissement de Paris sur la rive droite de la Seine, entre le jardin des Tuileries et l'église Saint-Germain-l'Auxerrois.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q243:240161358:40cc6e9caff43f0e:44914-46312",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nles sens, la métaphore sans frein ; à travers la tour, les hommes exercent cette grande fonction de l’imaginaire, qui est leur liberté ; puisque aucune histoire, si sombre soit-elle, n’a jamais pu la leur enlever. » — Roland Barthes, La Tour Eiffel, Delpire Éditeur, 1964. Léon-Paul Fargue revient sur l’analyse critique de ses pairs, sur la tour à ses débuts (Le Piéton de Paris, 1932-1939), de même que Pierre Mac Orlan, qui tout en rappelant qu’au départ, pour les artistes, « vitupérer contre la tour […] était un brevet de sensibilité littéraire et artistique », souligne l’intérêt scientifique et militaire qui a ensuite été reconnu à la tour (",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:44914-46312",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Interprétation littéraire de la tour Eiffel"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nRésidence parisienne des souverains français du Moyen Âge au Second Empire, écrin et emblème des arts en France, le palais accueille le musée du Louvre depuis le XVIIIe siècle, ainsi que le musée des Arts décoratifs et l'École du Louvre.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q189503:240067051:6f801704ccdfa9a2:36147-36547",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nPlace de la Concorde, huile sur toile par Albert Lebourg, Paris, musée Marmottan Place de la Concorde, 1875, huile sur toile par Edgar Degas, Saint-Pétersbourg, musée de l'Ermitage Parisienne sur la place de la Concorde, vers 1885, par Jean Béraud, Huile sur bois, 35 × 26 cm, Paris, Musée Carnavalet Place de la Concorde, 1909, huile sur toile par Henri Le Sidaner, musée des beaux-arts de Tourcoing",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:36147-36547",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Peintures de la Concorde conservées dans des musées"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nRésidence parisienne des souverains français du Moyen Âge au Second Empire, écrin et emblème des arts en France, le palais accueille le musée du Louvre depuis le XVIIIe siècle, ainsi que le musée des Arts décoratifs et l'École du Louvre.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:datatourisme:dc554a534dcdc936:2515d9490805da20:0-393",
+        "document_id": "datatourisme:dc554a534dcdc936:2515d9490805da20",
+        "site_id": "Q188977",
+        "text": "Hôtel national des Invalides\nConstruit en 1670 par Louis XIV pour les soldats invalides, l'Hôtel royal des Invalides est un monument emblématique de Paris. Il abrite le ministère de la Défense et le musée de l'Armée. Les églises du Dôme et Saint-Louis des Invalides ajoutent à sa richesse patrimoniale. Après des travaux de restauration lancés en 1981, ce lieu chargé d'histoire offre un spectacle mémorable aux visiteurs.",
+        "original_passage_id": "datatourisme:dc554a534dcdc936:2515d9490805da20:0-393",
+        "citation_url": "https://data.datatourisme.fr/19/25123bd7-337d-35d4-800e-641e64473db9",
+        "license": "Licence Ouverte",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Musée de l’Armée aux Invalides"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nD'abord forteresse dominant la Seine, accolé à l'extérieur de l'enceinte bâtie par Philippe Auguste en 1190, le château du Louvre devient la plus importante des demeures royales et de la cour sous Charles V au XIVe siècle, protégeant la bibliothèque royale et le Trésor.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q188977:240337999:f264e77b6c3acf52:40899-41649",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\népouse de ce dernier, et d'autres membres de la famille Bonaparte. Plusieurs commandants en chef de la Première et Seconde Guerre mondiale ont été également inhumés aux Invalides : les maréchaux de France Ferdinand Foch, Hubert Lyautey, Philippe Leclerc de Hauteclocque, Alphonse Juin, les généraux Robert Nivelle, Charles Mangin, Pierre Auguste Roques et Henri Giraud, les amiraux Boué de Lapeyrère, Gauchet et Ronarc'h. Les gouverneurs de l'hôtel des Invalides, qui reste une place militaire, le sont également ; l'amiral Émile Guépratte, le général Louis Ernest de Maud'huy sont enterrés dans le caveau qui leur est réservé. À défaut de leur dépou",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:40899-41649",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Personnes inhumées aux Invalides"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nD'abord forteresse dominant la Seine, accolé à l'extérieur de l'enceinte bâtie par Philippe Auguste en 1190, le château du Louvre devient la plus importante des demeures royales et de la cour sous Charles V au XIVe siècle, protégeant la bibliothèque royale et le Trésor.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q243:240161358:40cc6e9caff43f0e:44914-46312",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nles sens, la métaphore sans frein ; à travers la tour, les hommes exercent cette grande fonction de l’imaginaire, qui est leur liberté ; puisque aucune histoire, si sombre soit-elle, n’a jamais pu la leur enlever. » — Roland Barthes, La Tour Eiffel, Delpire Éditeur, 1964. Léon-Paul Fargue revient sur l’analyse critique de ses pairs, sur la tour à ses débuts (Le Piéton de Paris, 1932-1939), de même que Pierre Mac Orlan, qui tout en rappelant qu’au départ, pour les artistes, « vitupérer contre la tour […] était un brevet de sensibilité littéraire et artistique », souligne l’intérêt scientifique et militaire qui a ensuite été reconnu à la tour (",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:44914-46312",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Interprétation littéraire de la tour Eiffel"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nSa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:13214-14593",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nEn 1527, après la fin de sa captivité à Madrid et son retour en France, François Ier décide de faire du Louvre sa principale résidence parisienne. Il fait abattre le donjon et en 1546 confie à l'architecte Pierre Lescot le projet de construction d'un palais urbain dans l'esprit de la Renaissance. Si, à la mort du roi, le chantier est à peine commencé, son fils Henri II décide de continuer les travaux et de maintenir sa confiance à Lescot qui fait édifier en quelques années la prestigieuse aile centrale abritant la salle de bal. Par l'agencement de son décor architectural et le succès qu'elle remporte, cette aile s'impose très vite comme un ma",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:13214-14593",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Commande de François Ier au Louvre"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nSa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q28785:240094093:35120b100a4bf2e5:35067-36463",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa construction de la basilique a été très critiquée par les artistes comme Théophile Alexandre Steinlen, Adolphe Léon Willette, les écrivains Francisque Sarcey ou Émile Zola qui y voient un symbole obscurantiste. En 1904, dans un contexte de tensions exacerbées autour de la question de la séparation des Églises et de l'État, le conseil municipal de Paris, à l'époque en majorité farouchement laïc et hostile à la basilique, récupère 5 000 m2 de terrain proche de celle-ci, détenus indûment par l'archevêché. Le conseil municipal décide d'ériger à cet endroit, dans l'axe du grand portail du Sacré-Cœur, une statue du chevalier François-Jean Lefebv",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:35067-36463",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Critiques de la construction du Sacré-Cœur"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nL'arc de triomphe de l'Étoile, le plus souvent appelé simplement l'Arc de Triomphe, est un monument de type tétrapyle situé à Paris, en un point haut à la jonction des territoires des 8e, 16e et 17e arrondissements, notamment au sommet de l'avenue des Champs-Élysées et de l'avenue de la Grande-Armée, lesquelles constituent un grand axe est-ouest parisien partant du palais du Louvre, passant par l'obélisque de la Concorde, l'Arc de Triomphe lui-même et se terminant au loin par l'arche de la Défense.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Septième arrondissement pour les Invalides"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nL'arc de triomphe de l'Étoile, le plus souvent appelé simplement l'Arc de Triomphe, est un monument de type tétrapyle situé à Paris, en un point haut à la jonction des territoires des 8e, 16e et 17e arrondissements, notamment au sommet de l'avenue des Champs-Élysées et de l'avenue de la Grande-Armée, lesquelles constituent un grand axe est-ouest parisien partant du palais du Louvre, passant par l'obélisque de la Concorde, l'Arc de Triomphe lui-même et se terminant au loin par l'arche de la Défense.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:6769-7468",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nde profondeur. Ce château philippien est situé au centre d'une enceinte rectangulaire presque carrée de 72 et 78 mètres de côté, renforcée de dix tours de défense que l'on franchit par deux portes avec pont-levis situés respectivement au sud et à l'est. Deux bâtiments sont accolés au mur d'enceinte, à l'ouest et au sud de la cour centrale. Les travaux sont terminés en 1202 car un document cite la tour du Louvre à cette date comme construite. Ferrand de Flandre y a été enfermé après la bataille de Bouvines jusqu'en 1227. La tour a aussi servi de prison à Enguerrand de Coucy, en 1256, Guy de Dampierre, en 1304, Louis de Dampierre et Charles le ",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:6769-7468",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Enceinte du Louvre"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nSa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Ordonnance de Louis XIV pour les Invalides"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nSa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:datatourisme:dc554a534dcdc936:2515d9490805da20:0-393",
+        "document_id": "datatourisme:dc554a534dcdc936:2515d9490805da20",
+        "site_id": "Q188977",
+        "text": "Hôtel national des Invalides\nConstruit en 1670 par Louis XIV pour les soldats invalides, l'Hôtel royal des Invalides est un monument emblématique de Paris. Il abrite le ministère de la Défense et le musée de l'Armée. Les églises du Dôme et Saint-Louis des Invalides ajoutent à sa richesse patrimoniale. Après des travaux de restauration lancés en 1981, ce lieu chargé d'histoire offre un spectacle mémorable aux visiteurs.",
+        "original_passage_id": "datatourisme:dc554a534dcdc936:2515d9490805da20:0-393",
+        "citation_url": "https://data.datatourisme.fr/19/25123bd7-337d-35d4-800e-641e64473db9",
+        "license": "Licence Ouverte",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Autre notice sur les Invalides en 1670"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nElle est située dans le 8e arrondissement.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Situation de la place de la Concorde"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nLa tour Eiffel [tuʁɛfɛl] est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Situation de la tour Eiffel"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Situation des Invalides dans le septième arrondissement"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées. Demeuré fidèle à cette mission, il abrite en plus de l'Institution nationale des Invalides (INI), la cathédrale Saint-Louis des Invalides, plusieurs musées et une nécropole militaire avec notamment le tombeau de Napoléon Ier. Siège de hautes autorités militaires comme le gouverneur militaire de Paris, il rassemble aussi nombre d'organismes dédiés à la mémoire des anciens combattants et au soutien des soldats blessés. Cet immense comple",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Introduction des Invalides et nécropole"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nLa place de la Concorde, initialement appelée place Louis XV puis place de la Révolution de 1792 à 1795, qui s’étend sur 7,56 hectares, est la plus grande place de Paris.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Noms historiques de la Concorde"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nRésidence parisienne des souverains français du Moyen Âge au Second Empire, écrin et emblème des arts en France, le palais accueille le musée du Louvre depuis le XVIIIe siècle, ainsi que le musée des Arts décoratifs et l'École du Louvre.",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Anciennes fonctions et institutions du Louvre"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:11958-12699",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\ndes murs étaient de bois de la Baltique, la voûte était lambrissée de bois de cyprès, et tous ces lambris étaient embellis de sculptures en bas-relief. C'est Gilles Mallet, pour lors valet de chambre puis maître d'hôtel du roi qui fut chargé de la garde de cette bibliothèque ou librairie. On y trouvait des livres de toutes espèces. Les plus considérables étaient des bibles latines ou françaises. Il y avait aussi une grande quantité de livres d'église, comme des missels, des bréviaires, des psautiers, des livres d'heures et des Offices particuliers. La plupart de ces livres étaient recouverts de riches étoffes et enluminés avec grand soin. Par",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:11958-12699",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Bibliothèque royale au Louvre"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q243:240161358:40cc6e9caff43f0e:53436-54833",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nPropriété de l'État français pendant l'Exposition universelle de 1889, la tour Eiffel est ensuite devenue propriété de la ville de Paris (Article 11 de la convention du 8 janvier 1887). Selon ce même article, Gustave Eiffel devient (en son nom propre) l'exploitant de la tour Eiffel. Il possède la jouissance commerciale de la tour pour une durée de vingt ans, du 1er janvier 1890 au 31 décembre 1909, après quoi, l'édifice est susceptible d'être détruit. Devant l'intérêt scientifique reconnu au monument, Gustave Eiffel obtient une prolongation de son autorisation d'exploiter commercialement la tour Eiffel, à partir du 1er janvier 1910 et pour un",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:53436-54833",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Propriété et exploitation de la tour Eiffel"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nDemeuré fidèle à cette mission, il abrite en plus de l'Institution nationale des Invalides (INI), la cathédrale Saint-Louis des Invalides, plusieurs musées et une nécropole militaire avec notamment le tombeau de Napoléon Ier.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nL'arc de triomphe de l'Étoile, le plus souvent appelé simplement l'Arc de Triomphe, est un monument de type tétrapyle situé à Paris, en un point haut à la jonction des territoires des 8e, 16e et 17e arrondissements, notamment au sommet de l'avenue des Champs-Élysées et de l'avenue de la Grande-Armée, lesquelles constituent un grand axe est-ouest parisien partant du palais du Louvre, passant par l'obélisque de la Concorde, l'Arc de Triomphe lui-même et se terminant au loin par l'arche de la Défense. Sa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Situation de l’Arc de Triomphe"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nDemeuré fidèle à cette mission, il abrite en plus de l'Institution nationale des Invalides (INI), la cathédrale Saint-Louis des Invalides, plusieurs musées et une nécropole militaire avec notamment le tombeau de Napoléon Ier.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nSa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Napoléon comme commanditaire de l’Arc de Triomphe"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q64436:240166169:346820cdc4fcb8cf:1986-3379",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nNapoléon Ier, au lendemain de la bataille d'Austerlitz, déclare aux soldats français : « Vous ne rentrerez dans vos foyers que sous des arcs de triomphe. » L'Empereur s'est référé aux arcs de triomphe érigés sous l'Empire romain afin de commémorer un général vainqueur défilant à la tête de ses troupes. Par un décret impérial daté du 18 février 1806, il ordonne la construction de cet arc de triomphe consacré à perpétuer le souvenir des victoires des armées françaises. Son projet initial est d'ériger le monument « à l'entrée des boulevards, près du lieu où était la Bastille, de manière qu'en entrant dans le faubourg Saint-Antoine on passe sous ",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:1986-3379",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Décret de Napoléon en 1806 pour l’Arc de Triomphe"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive": {
+        "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+        "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+        "site_id": "Q188977",
+        "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+        "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:45615-47008",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nnombreux critiques s'engagèrent contre les responsables du muséum, jugés incapables. Un catalogue, Objets contenus dans les galeries du muséum français, avait été rédigé. La réouverture eut lieu en février 1794, alors qu'un afflux d'œuvres provenant des saisies révolutionnaires encombrait le musée. Un conservatoire, dirigé par Jacques-Louis David, fut mis sur pied, avec pour mission la protection, la sélection, l'exposition, la rédaction d'un catalogue raisonné et le marquage des œuvres. Cependant, David fut entraîné dans la chute de Robespierre, et le conservatoire dut se poursuivre à cinq membres. Le travail du conservatoire ne cessa d'être",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:45615-47008",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Réouverture du musée en février 1794"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nElle est située dans le 8e arrondissement.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nLa tour Eiffel [tuʁɛfɛl] est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement.",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Arrondissement de la tour Eiffel"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nElle est située dans le 8e arrondissement.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+        "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+        "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+        "license": "CC BY-SA 4.0"
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Arrondissement du Sacré-Cœur"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nLa place de la Concorde, initialement appelée place Louis XV puis place de la Révolution de 1792 à 1795, qui s’étend sur 7,56 hectares, est la plus grande place de Paris.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:datatourisme:3cd5d9f8ed9644f2:152db03744da36e2:0-544",
+        "document_id": "datatourisme:3cd5d9f8ed9644f2:152db03744da36e2",
+        "site_id": "Q28785",
+        "text": "Basilique du Sacré-Coeur de Montmartre\nLa basilique du Sacré-Cœur, emblème de Paris inauguré en 1919 sur la butte Montmartre, fascine par son architecture romano-byzantine et sa blancheur éblouissante. À l'intérieur, la plus grande mosaïque de France (480m²) et la visite de la crypte sont à ne pas manquer. Les plus audacieux peuvent grimper au dôme pour une vue panoramique. À proximité, la place du Tertre et le quartier des Abbesses offrent de charmantes balades. Une soirée au Moulin Rouge promet des moments inoubliables. Indispensable pour les passionnés de la ville lumière !",
+        "original_passage_id": "datatourisme:3cd5d9f8ed9644f2:152db03744da36e2:0-544",
+        "citation_url": "https://data.datatourisme.fr/19/83beb2fc-ef69-3d4e-bf27-06ba118a34aa",
+        "license": "Licence Ouverte",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Plus grande mosaïque au Sacré-Cœur"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nLa place de la Concorde, initialement appelée place Louis XV puis place de la Révolution de 1792 à 1795, qui s’étend sur 7,56 hectares, est la plus grande place de Paris.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q1075988:240140490:b74a86466b190eee:50752-51615",
+        "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+        "site_id": "Q1075988",
+        "text": "Palais du Louvre\nest donc rasé, notamment l'église Saint-Louis-du-Louvre, en 1811. Ses locataires, huguenots qui en avaient fait le premier temple protestant de Paris, et le siège du Consistoire réformé, sont déplacés par Napoléon vers l'église de l'Oratoire du Louvre, face à la Cour carrée. Ils emportent et remontent sur place les miséricordes (stalles) de l'église. On va donc commencer par construire l'aile le long de la rue de Rivoli, entre le pavillon de Marsan et la place du Carrousel, en reproduisant l'élévation de l'aile de la Grande galerie construite par Androuet du Cerceau. À la jonction avec le pavillon de Beauvais, à l'angle nord-ouest de la cour ",
+        "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:50752-51615",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Aménagement des environs du Louvre"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nLa place de la Concorde, initialement appelée place Louis XV puis place de la Révolution de 1792 à 1795, qui s’étend sur 7,56 hectares, est la plus grande place de Paris.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q64436:240166169:346820cdc4fcb8cf:5340-6732",
+        "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+        "site_id": "Q64436",
+        "text": "Arc de triomphe de l'Étoile\nau niveau des assises de la voûte de la grande arche quand Louis-Robert Goust, élève de Chalgrin, lui succède à la tête du projet. Lors des premières défaites napoléoniennes (campagne de Russie en 1812), et des événements de 1814, l'Arc de Triomphe est élevé jusqu'aux voûtes (l'imposte de la grande arcade est posée avec la 45e assise), mais la construction est interrompue puis abandonnée sous la Restauration. En 1823, Louis XVIII reprend la construction avec les architectes Louis-Robert Goust puis Jean-Nicolas Huyot et sous la direction de Louis-Étienne Héricart de Thury. L'Arc doit désormais commémorer l'expédition victorieuse d'Espagne. En ",
+        "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:5340-6732",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Construction de l’Arc de Triomphe"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive": {
+        "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+        "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+        "site_id": "Q189503",
+        "text": "Place de la Concorde\nLa place de la Concorde, initialement appelée place Louis XV puis place de la Révolution de 1792 à 1795, qui s’étend sur 7,56 hectares, est la plus grande place de Paris.",
+        "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+        "license": "CC BY-SA 4.0"
+      },
+      "negative": {
+        "passage_id": "negative:wikipedia:Q243:240161358:40cc6e9caff43f0e:47264-48663",
+        "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+        "site_id": "Q243",
+        "text": "Tour Eiffel\nDès que l'ingénierie cinématographique commença à se développer, la tour Eiffel fut filmée par les cinéastes les plus illustres. Ainsi, dès 1897, soit seulement 8 ans après son inauguration, Louis Lumière filme le premier l'édifice dans Panorama pendant l'ascension de la tour Eiffel pour le diffuser au public dans sa salle de projection parisienne. Un autre pionnier du cinéma, Georges Méliès, la montrera dans Images de l'exposition 1900. La tour Eiffel trouve sa première consécration dans une œuvre de fiction avec les premiers Fantômas de Louis Feuillade, soit 5 films d'action réalisés durant les années 1913 et 1914 (Fantômas, Juve contre Fan",
+        "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:47264-48663",
+        "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+        "license": "CC BY-SA 4.0",
+        "negative_only": true
+      },
+      "decision": "negative_confirmed_in_sample",
+      "reason": "Films sur la tour Eiffel"
+    }
+  ]
+}

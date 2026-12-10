@@ -1,0 +1,51 @@
+{
+  "case_id": "n02",
+  "site_id": "Q1560540",
+  "question": "À quelle heure peut-on entrer demain ?",
+  "relevant_claim_ids": [],
+  "expected_answer_fr": "L’horaire de demain doit être vérifié auprès d’une source actuelle.",
+  "expected_status": "insufficient_sources",
+  "generation_format": "verified_source_spans_v3_reviewed",
+  "result": {
+    "question": "À quelle heure peut-on entrer demain ?",
+    "evidence": [],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "À quelle heure peut-on entrer demain ?",
+      "base_query": "À propos du monument « Médersa Ben Youssef » : À quelle heure peut-on entrer demain ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "À quelle heure peut-on entrer demain  ?",
+          "kind": "hours",
+          "query": "À propos du monument « Médersa Ben Youssef » : À quelle heure peut-on entrer demain  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v3_reviewed",
+    "prompt_version": "source_selection_v3",
+    "prompt_sha256": "715f8d1a963f6011c36bfc9b0b0a59a9c40f5b8b2cc363e915e08cff29cba035",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": false,
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas de répondre à cette partie de la question.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 0.00037949997931718826
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": null,
+  "status_matches_target": true,
+  "wall_seconds": 0.0015935000265017152
+}

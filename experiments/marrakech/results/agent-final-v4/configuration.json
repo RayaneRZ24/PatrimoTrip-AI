@@ -1,0 +1,13 @@
+{
+  "stage": "agent-final-v4",
+  "model": "models\\qwen3.5-4b\\Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+  "source_sha256": {
+    "grounded_rag.py": "06fe868d09bb04f7cb89bbb9192e70374258dbe729ac86006c014efb4ee665d8",
+    "facet_rag.py": "9f2ebe5160882f9781a840df876ec822929af3dd389efba08fde9849f1667e62",
+    "hybrid.py": "4326b7e83910d882dbb8f21dd39f11968622fcf49cff46f399b5c0b702485b8f"
+  },
+  "dataset_role": "development_control_set_not_held_out",
+  "retrieval": "site-filtered BM25; no dense inference",
+  "review_status": "automated traceability and annotated passage coverage; manual semantics still required"
+}

@@ -1,0 +1,253 @@
+{
+  "case_id": "k03",
+  "site_id": "Q1137533",
+  "question": "La première Koutoubia a-t-elle été démolie immédiatement avant la seconde ?",
+  "relevant_claim_ids": [
+    "K03"
+  ],
+  "expected_answer_fr": "Cette formulation est écartée : Stockstill rapporte une coexistence matérielle, sans prouver un double usage rituel simultané.",
+  "expected_status": "qualified",
+  "generation_format": "verified_source_spans_v2_scoped",
+  "result": {
+    "question": "La première Koutoubia a-t-elle été démolie immédiatement avant la seconde ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K02",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "K02",
+          "completion"
+        ],
+        "start": 211,
+        "end": 405,
+        "text": "Dans la chronologie approximative proposée par Stockstill, une seconde salle de la Koutoubia s’ajoute une dizaine d’années après la première. Les dates exactes d’achèvement ne sont pas établies.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K04",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K04",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "K04",
+          "purpose"
+        ],
+        "start": 635,
+        "end": 880,
+        "text": "La Koutoubia a une fonction de mosquée de prière collective liée au pouvoir almohade. L’ajout d’une seconde salle et son orientation ont des explications discutées ; une simple erreur de direction corrigée n’est pas retenue comme cause certaine.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K01",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K01",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "K01",
+          "period_patron"
+        ],
+        "start": 0,
+        "end": 209,
+        "text": "Selon la reconstitution d’Abbey Stockstill publiée en 2018, le premier chantier de la Koutoubia commence en 1147 sous le patronage d’Abdelmoumen. La Koutoubia est un complexe religieux almohade du XIIe siècle.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K05",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K05",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "K05",
+          "architect"
+        ],
+        "start": 882,
+        "end": 1083,
+        "text": "Le corpus revu n’établit pas le nom d’un architecte individuel de la Koutoubia, ni la date exacte d’achèvement de son minaret. Abdelmoumen est identifié comme commanditaire dans la chronologie retenue.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "La première Koutoubia a-t-elle été démolie immédiatement avant la seconde ?",
+      "base_query": "À propos du monument « Mosquée Koutoubia » : La première Koutoubia a-t-elle été démolie immédiatement avant la seconde ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "La première Koutoubia a-t-elle été démolie immédiatement avant la seconde  ?",
+          "kind": "generic",
+          "query": "À propos du monument « Mosquée Koutoubia » : La première Koutoubia a-t-elle été démolie immédiatement avant la seconde  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v2_scoped",
+    "prompt_version": "verified_source_spans_v2_scoped",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": true,
+    "raw_response": "{\n  \"answers\": [\n    {\n      \"facet_id\": \"F1\",\n      \"status\": \"insufficient_sources\",\n      \"sentence_ids\": []\n    }\n  ]\n}",
+    "usage": {
+      "completion_tokens": 48,
+      "prompt_tokens": 754,
+      "total_tokens": 802,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 754,
+      "prompt_ms": 4066.804,
+      "prompt_per_token_ms": 5.39363925729443,
+      "prompt_per_second": 185.40357489566748,
+      "predicted_n": 48,
+      "predicted_ms": 3946.391,
+      "predicted_per_token_ms": 83.9657659574468,
+      "predicted_per_second": 11.909615646295565
+    },
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas de répondre à cette partie de la question.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 8.130359500006307
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": 0.0,
+  "status_matches_target": false,
+  "wall_seconds": 8.132694099971559
+}

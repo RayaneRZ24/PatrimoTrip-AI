@@ -1,0 +1,240 @@
+{
+  "case_id": "b03",
+  "site_id": "Q2465115",
+  "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+  "relevant_claim_ids": [
+    "B03"
+  ],
+  "expected_answer_fr": "El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport ; il faut limiter l’attribution aux agrandissements documentés.",
+  "expected_status": "answered",
+  "generation_format": "verified_source_spans_v2_scoped",
+  "result": {
+    "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B03",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B03",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B03",
+          "architect"
+        ],
+        "start": 424,
+        "end": 697,
+        "text": "L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-MJCC",
+          "S-B-RAP",
+          "S-B-ARC"
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B04",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B04",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B04",
+          "purpose"
+        ],
+        "start": 699,
+        "end": 906,
+        "text": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MC"
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B02",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B02",
+          "patron"
+        ],
+        "start": 232,
+        "end": 422,
+        "text": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-MC",
+          "S-B-ARC",
+          "S-B-RAP"
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B06",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B06",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B06",
+          "architecture"
+        ],
+        "start": 1210,
+        "end": 1406,
+        "text": "Le Palais de la Bahia réunit des cours, des jardins et des salles aux décors de zellige, de stuc et de bois travaillé. Le développement par ajouts successifs explique son organisation irrégulière.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MJCC",
+          "S-B-MC"
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+      "base_query": "À propos du monument « Palais El Bahia » : Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed  ?",
+          "kind": "designer",
+          "query": "À propos du monument « Palais El Bahia » : Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v2_scoped",
+    "prompt_version": "verified_source_spans_v2_scoped",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": false,
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas d’identifier avec certitude l’architecte demandé. Un commanditaire ou un restaurateur ne doit pas être présenté comme l’architecte d’origine.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 0.00106519996188581
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": 0.0,
+  "status_matches_target": false,
+  "wall_seconds": 0.003091599966865033
+}

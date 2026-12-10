@@ -1,0 +1,16 @@
+{
+  "stage": "agent-final-v4",
+  "real_local_model": true,
+  "cases_completed": 0,
+  "cases_expected": 0,
+  "errors": 0,
+  "reference_failures": 0,
+  "model_calls": 0,
+  "status_target_matches": 0,
+  "median_seconds": null,
+  "p95_seconds": null,
+  "server_left_running": false,
+  "semantic_review_complete": false,
+  "extra_checks": 3,
+  "dataset": "development controls; cannot estimate general accuracy"
+}

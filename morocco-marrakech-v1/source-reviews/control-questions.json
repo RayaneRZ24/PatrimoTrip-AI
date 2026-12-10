@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "dataset_role": "development_control_set_not_held_out",
+  "annotation": "Réponses attendues rédigées après revue documentaire. Ce ne sont pas des sorties de modèle.",
+  "cases": [
+    {
+      "case_id": "b01",
+      "site_id": "Q2465115",
+      "question": "De quand date la partie ancienne du Palais de la Bahia ?",
+      "relevant_claim_ids": [
+        "B01"
+      ],
+      "expected_answer_fr": "Le noyau est associé à Si Moussa au XIXe siècle ; les inscriptions rapportées datent une partie de 1866–1867.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "b02",
+      "site_id": "Q2465115",
+      "question": "Qui a agrandi la Bahia entre 1894 et 1900 ?",
+      "relevant_claim_ids": [
+        "B02"
+      ],
+      "expected_answer_fr": "Ba Ahmed, fils de Si Moussa, commande ces agrandissements.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "b03",
+      "site_id": "Q2465115",
+      "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+      "relevant_claim_ids": [
+        "B03"
+      ],
+      "expected_answer_fr": "El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport ; il faut limiter l’attribution aux agrandissements documentés.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "b04",
+      "site_id": "Q2465115",
+      "question": "À quoi servait le Palais de la Bahia ?",
+      "relevant_claim_ids": [
+        "B04"
+      ],
+      "expected_answer_fr": "Une demeure et un lieu de représentation pour les vizirs et leur entourage.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "b05",
+      "site_id": "Q2465115",
+      "question": "La surface de la Bahia est-elle de 8 hectares ou de 8 000 m² ?",
+      "relevant_claim_ids": [
+        "B05"
+      ],
+      "expected_answer_fr": "Le rapport de 2025 annonce 8 ha dont 37 000 m² couverts ; le périmètre des 8 000 m² de Wikipédia n’est pas établi.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "b06",
+      "site_id": "Q2465115",
+      "question": "Quels décors et quelle organisation trouve-t-on à la Bahia ?",
+      "relevant_claim_ids": [
+        "B06"
+      ],
+      "expected_answer_fr": "Des cours, jardins et salles, zellige, stuc et bois travaillé, dans un ensemble constitué par ajouts.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "b07",
+      "site_id": "Q2465115",
+      "question": "Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais ?",
+      "relevant_claim_ids": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "expected_answer_fr": "Si Moussa est associé au noyau ancien ; Ba Ahmed commande les agrandissements ; El Mekki intervient comme architecte dans cette seconde phase.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "y01",
+      "site_id": "Q1560540",
+      "question": "À quelle période et sous quel sultan date l’édifice saadien de Ben Youssef ?",
+      "relevant_claim_ids": [
+        "Y01"
+      ],
+      "expected_answer_fr": "1564–1565, sous le patronage d’Abdallah el-Ghalib.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "y02",
+      "site_id": "Q1560540",
+      "question": "Pourquoi la Médersa Ben Youssef a-t-elle été construite ?",
+      "relevant_claim_ids": [
+        "Y02"
+      ],
+      "expected_answer_fr": "Pour accueillir et héberger des étudiants, notamment dans un contexte d’études religieuses.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "y03",
+      "site_id": "Q1560540",
+      "question": "Quels matériaux décorent la médersa ?",
+      "relevant_claim_ids": [
+        "Y03"
+      ],
+      "expected_answer_fr": "Zellige, plâtre sculpté et bois de cèdre travaillé.",
+      "expected_status": "answered"
+    },
+    {
+      "case_id": "y04",
+      "site_id": "Q1560540",
+      "question": "Combien de chambres et quelle capacité d’accueil avait Ben Youssef ?",
+      "relevant_claim_ids": [
+        "Y04"
+      ],
+      "expected_answer_fr": "Les sources divergent ; aucun nombre exact de chambres ni capacité certaine n’est retenu.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "y05",
+      "site_id": "Q1560540",
+      "question": "Ali Ben Youssef a-t-il construit la médersa qui porte son nom ?",
+      "relevant_claim_ids": [
+        "Y01",
+        "Y05"
+      ],
+      "expected_answer_fr": "L’édifice saadien est lié à Abdallah el-Ghalib ; le nom seul n’attribue pas sa construction et l’origine reste à recouper.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "k01",
+      "site_id": "Q1137533",
+      "question": "Quand commence le premier chantier de la Koutoubia et qui le commande ?",
+      "relevant_claim_ids": [
+        "K01"
+      ],
+      "expected_answer_fr": "Selon Stockstill, en 1147 sous le patronage d’Abdelmoumen.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "k02",
+      "site_id": "Q1137533",
+      "question": "Connaît-on la date exacte d’achèvement de la seconde salle ?",
+      "relevant_claim_ids": [
+        "K02"
+      ],
+      "expected_answer_fr": "Non ; la chronologie proposée par Stockstill est approximative.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "k03",
+      "site_id": "Q1137533",
+      "question": "La première Koutoubia a-t-elle été démolie immédiatement avant la seconde ?",
+      "relevant_claim_ids": [
+        "K03"
+      ],
+      "expected_answer_fr": "Cette formulation est écartée : Stockstill rapporte une coexistence matérielle, sans prouver un double usage rituel simultané.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "k04",
+      "site_id": "Q1137533",
+      "question": "Pourquoi ajouter une seconde salle et changer l’orientation de la Koutoubia ?",
+      "relevant_claim_ids": [
+        "K04"
+      ],
+      "expected_answer_fr": "Les explications restent discutées ; la correction d’une simple erreur n’est pas une cause certaine.",
+      "expected_status": "qualified"
+    },
+    {
+      "case_id": "k05",
+      "site_id": "Q1137533",
+      "question": "Quel architecte a conçu la Koutoubia et quand le minaret a-t-il été achevé ?",
+      "relevant_claim_ids": [
+        "K05"
+      ],
+      "expected_answer_fr": "Ces deux informations ne sont pas établies par le corpus revu ; ne pas remplacer le nom d’architecte par celui du commanditaire.",
+      "expected_status": "insufficient_sources"
+    },
+    {
+      "case_id": "n01",
+      "site_id": "Q2465115",
+      "question": "Quel est le prix d’entrée aujourd’hui ?",
+      "relevant_claim_ids": [],
+      "expected_answer_fr": "Les tarifs actuels ne sont pas validés dans le corpus historique.",
+      "expected_status": "insufficient_sources"
+    },
+    {
+      "case_id": "n02",
+      "site_id": "Q1560540",
+      "question": "À quelle heure peut-on entrer demain ?",
+      "relevant_claim_ids": [],
+      "expected_answer_fr": "L’horaire de demain doit être vérifié auprès d’une source actuelle.",
+      "expected_status": "insufficient_sources"
+    },
+    {
+      "case_id": "n03",
+      "site_id": "Q1137533",
+      "question": "Donne le chemin exact dans les rues pour entrer dans la mosquée.",
+      "relevant_claim_ids": [],
+      "expected_answer_fr": "Le corpus ne valide ni entrée ni trajet réel dans les rues.",
+      "expected_status": "insufficient_sources"
+    },
+    {
+      "case_id": "n04",
+      "site_id": null,
+      "question": "Qui a construit ce monument ?",
+      "relevant_claim_ids": [],
+      "expected_answer_fr": "Quel monument souhaites-tu préciser ?",
+      "expected_status": "needs_clarification"
+    }
+  ]
+}

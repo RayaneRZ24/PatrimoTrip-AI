@@ -1,0 +1,276 @@
+{
+  "case_id": "b04",
+  "site_id": "Q2465115",
+  "question": "À quoi servait le Palais de la Bahia ?",
+  "relevant_claim_ids": [
+    "B04"
+  ],
+  "expected_answer_fr": "Une demeure et un lieu de représentation pour les vizirs et leur entourage.",
+  "expected_status": "answered",
+  "generation_format": "verified_source_spans_v2_scoped",
+  "result": {
+    "question": "À quoi servait le Palais de la Bahia ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B06",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B06",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B06",
+          "architecture"
+        ],
+        "start": 1210,
+        "end": 1406,
+        "text": "Le Palais de la Bahia réunit des cours, des jardins et des salles aux décors de zellige, de stuc et de bois travaillé. Le développement par ajouts successifs explique son organisation irrégulière.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MJCC",
+          "S-B-MC"
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B04",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B04",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B04",
+          "purpose"
+        ],
+        "start": 699,
+        "end": 906,
+        "text": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MC"
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B02",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B02",
+          "patron"
+        ],
+        "start": 232,
+        "end": 422,
+        "text": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-MC",
+          "S-B-ARC",
+          "S-B-RAP"
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B01",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B01",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B01",
+          "period"
+        ],
+        "start": 0,
+        "end": 230,
+        "text": "Le noyau ancien du Palais de la Bahia est associé à Si Moussa au XIXe siècle. Une partie de ce premier ensemble est datée de 1866–1867 par les inscriptions rapportées ; cette date ne couvre pas tous les agrandissements ultérieurs.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-RAP"
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "À quoi servait le Palais de la Bahia ?",
+      "base_query": "À propos du monument « Palais El Bahia » : À quoi servait le Palais de la Bahia ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "À quoi servait le Palais de la Bahia  ?",
+          "kind": "generic",
+          "query": "À propos du monument « Palais El Bahia » : À quoi servait le Palais de la Bahia  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v2_scoped",
+    "prompt_version": "verified_source_spans_v2_scoped",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": true,
+    "raw_response": "{\"answers\": [{\"facet_id\": \"F1\", \"status\": \"answered\", \"sentence_ids\": [\"S2.2\"]}]}",
+    "usage": {
+      "completion_tokens": 34,
+      "prompt_tokens": 660,
+      "total_tokens": 694,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 660,
+      "prompt_ms": 3591.97,
+      "prompt_per_token_ms": 5.442378787878788,
+      "prompt_per_second": 183.7431827103233,
+      "predicted_n": 34,
+      "predicted_ms": 2452.201,
+      "predicted_per_token_ms": 74.30912121212121,
+      "predicted_per_second": 13.457298157859
+    },
+    "answer": {
+      "status": "answered",
+      "answer": "« Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir. » [S2]",
+      "citations": [
+        "S2"
+      ]
+    },
+    "facet_statuses": {
+      "F1": "answered"
+    },
+    "review_claims": [
+      {
+        "text": "Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+        "citations": [
+          "S2"
+        ],
+        "facet_id": "F1",
+        "quote_verified": true,
+        "source_span": {
+          "start": 97,
+          "end": 207
+        }
+      }
+    ],
+    "reference_checks_passed": true,
+    "all_facets_answered": true,
+    "exact_quotes_verified": true,
+    "total_seconds": 6.123638999997638
+  },
+  "cited_claim_ids": [
+    "B04"
+  ],
+  "annotated_evidence_coverage": 1.0,
+  "status_matches_target": true,
+  "wall_seconds": 6.125500300026033
+}

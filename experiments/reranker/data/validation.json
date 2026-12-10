@@ -1,0 +1,119 @@
+{
+  "split": "validation",
+  "monuments": [
+    "Q2981",
+    "Q187840"
+  ],
+  "candidates": [
+    {
+      "passage_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+      "document_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932",
+      "site_id": "Q2981",
+      "text": "Cathédrale Notre-Dame de Paris\nSituée sur l'île de la Cité, dans le 4e arrondissement de la capitale, elle constitue un lieu de culte catholique et sert de siège à l'archidiocèse de Paris, dédié à la Vierge Marie.",
+      "original_passage_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932:0-1391",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240334275",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+      "document_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932",
+      "site_id": "Q2981",
+      "text": "Cathédrale Notre-Dame de Paris\nSa construction est lancée en 1163 sous l'impulsion de l'évêque Maurice de Sully, et s'étale sur près de deux siècles, pour se terminer au milieu du XIVe siècle vers 1345.",
+      "original_passage_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932:0-1391",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240334275",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+      "document_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932",
+      "site_id": "Q2981",
+      "text": "Cathédrale Notre-Dame de Paris\nAprès la Révolution française, entre 1845 et 1867, la cathédrale bénéficie d'une importante restauration, parfois controversée, sous la direction de l'architecte Eugène Viollet-le-Duc, qui y incorpore des éléments et des motifs inédits, dont une nouvelle flèche.",
+      "original_passage_id": "wikipedia:Q2981:240334275:1d0527fcc44fd932:0-1391",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240334275",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+      "document_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e",
+      "site_id": "Q187840",
+      "text": "Opéra Garnier\nSur une conception de l'architecte Charles Garnier retenue à la suite d'un concours, sa construction, décidée par Napoléon III dans le cadre des transformations de Paris menées par le préfet Haussmann et interrompue par la guerre de 1870, fut reprise au début de la Troisième République, après la destruction par incendie de l'opéra Le Peletier en 1873.",
+      "original_passage_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e:0-1398",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240044545",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+      "document_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e",
+      "site_id": "Q187840",
+      "text": "Opéra Garnier\nIl est situé place de l'Opéra, à l'extrémité nord de l'avenue de l'Opéra et au carrefour de nombreuses voies.",
+      "original_passage_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e:0-1398",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240044545",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+      "document_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e",
+      "site_id": "Q187840",
+      "text": "Opéra Garnier\nLe bâtiment est inauguré le 5 janvier 1875 par le président de la République Mac Mahon sous la IIIe République.",
+      "original_passage_id": "wikipedia:Q187840:240044545:eb71ac515abf7e2e:0-1398",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240044545",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "Q2981-1",
+      "site_id": "Q2981",
+      "question": "Sur quelle île se trouve Notre-Dame de Paris ?",
+      "positive_ids": [
+        "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+      ],
+      "verified_quote": "Située sur l'île de la Cité"
+    },
+    {
+      "query_id": "Q2981-2",
+      "site_id": "Q2981",
+      "question": "Quelle cathédrale parisienne a vu sa construction commencer en 1163 sous Maurice de Sully ?",
+      "positive_ids": [
+        "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34"
+      ],
+      "verified_quote": "Sa construction est lancée en 1163"
+    },
+    {
+      "query_id": "Q2981-3",
+      "site_id": "Q2981",
+      "question": "Quelle cathédrale fut restaurée entre 1845 et 1867 sous la direction de Viollet-le-Duc ?",
+      "positive_ids": [
+        "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b"
+      ],
+      "verified_quote": "entre 1845 et 1867"
+    },
+    {
+      "query_id": "Q187840-1",
+      "site_id": "Q187840",
+      "question": "Qui a conçu le palais Garnier ?",
+      "positive_ids": [
+        "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+      ],
+      "verified_quote": "Sur une conception de l'architecte Charles Garnier"
+    },
+    {
+      "query_id": "Q187840-2",
+      "site_id": "Q187840",
+      "question": "Quel théâtre national parisien se trouve place de l’Opéra ?",
+      "positive_ids": [
+        "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed"
+      ],
+      "verified_quote": "Il est situé place de l'Opéra"
+    },
+    {
+      "query_id": "Q187840-3",
+      "site_id": "Q187840",
+      "question": "Quel bâtiment de spectacle fut inauguré le 5 janvier 1875 par Mac Mahon ?",
+      "positive_ids": [
+        "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6"
+      ],
+      "verified_quote": "Le bâtiment est inauguré le 5 janvier 1875"
+    }
+  ]
+}

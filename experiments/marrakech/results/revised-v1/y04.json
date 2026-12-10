@@ -1,0 +1,413 @@
+{
+  "case_id": "y04",
+  "site_id": "Q1560540",
+  "question": "Combien de chambres et quelle capacité d’accueil avait Ben Youssef ?",
+  "relevant_claim_ids": [
+    "Y04"
+  ],
+  "expected_answer_fr": "Les sources divergent ; aucun nombre exact de chambres ni capacité certaine n’est retenu.",
+  "expected_status": "qualified",
+  "generation_format": "verified_source_spans_v3_reviewed",
+  "result": {
+    "question": "Combien de chambres et quelle capacité d’accueil avait Ben Youssef ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q1560540:2026-12-03:Y04",
+        "document_id": "reviewed:Q1560540:2026-12-03",
+        "site_id": "Q1560540",
+        "claim_id": "Y04",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "Y04",
+          "capacity"
+        ],
+        "start": 541,
+        "end": 718,
+        "text": "Les sources consultées divergent sur le nombre de chambres de la Médersa Ben Youssef. Le pilote ne retient pas de décompte exact ni de capacité certaine d’accueil des étudiants.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-Y-HOME",
+          "S-Y-ARC"
+        ],
+        "reviewed_facet": "capacity",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-Y-HOME",
+            "title": "Médersa Ben Youssef à Marrakech",
+            "url": "https://www.medersabenyoussef.ma/",
+            "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+          },
+          {
+            "id": "S-Y-ARC",
+            "title": "Ben Youssef Madrasa",
+            "url": "https://next.archnet.org/sites/2160",
+            "locator": "Description, introduction ; Events"
+          }
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Médersa Ben Youssef — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Médersa Ben Youssef",
+            "revision_id": 235542725,
+            "revision_timestamp": "2026-04-25T00:30:09Z",
+            "page_id": 661888,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=235542725",
+            "wikibase_item": "Q1560540",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-Y-HOME",
+              "title": "Médersa Ben Youssef à Marrakech",
+              "url": "https://www.medersabenyoussef.ma/",
+              "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+            },
+            {
+              "id": "S-Y-ARC",
+              "title": "Ben Youssef Madrasa",
+              "url": "https://next.archnet.org/sites/2160",
+              "locator": "Description, introduction ; Events"
+            },
+            {
+              "id": "S-Y-ARCH",
+              "title": "Architecture de la Médersa Ben Youssef",
+              "url": "https://www.medersabenyoussef.ma/architecture/",
+              "locator": "Bois sculpté ; Zellige ; Plâtre sculpté ; Plan, salle de prière et patio"
+            }
+          ]
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1560540:2026-12-03:Y02",
+        "document_id": "reviewed:Q1560540:2026-12-03",
+        "site_id": "Q1560540",
+        "claim_id": "Y02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "Y02",
+          "purpose"
+        ],
+        "start": 193,
+        "end": 367,
+        "text": "La Médersa Ben Youssef servait à accueillir et à héberger des étudiants, notamment pour les études religieuses. Elle comprend des chambres d’étudiants et une salle de prière.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-Y-HOME",
+          "S-Y-ARCH",
+          "S-Y-ARC"
+        ],
+        "reviewed_facet": "purpose",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-Y-HOME",
+            "title": "Médersa Ben Youssef à Marrakech",
+            "url": "https://www.medersabenyoussef.ma/",
+            "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+          },
+          {
+            "id": "S-Y-ARCH",
+            "title": "Architecture de la Médersa Ben Youssef",
+            "url": "https://www.medersabenyoussef.ma/architecture/",
+            "locator": "Bois sculpté ; Zellige ; Plâtre sculpté ; Plan, salle de prière et patio"
+          },
+          {
+            "id": "S-Y-ARC",
+            "title": "Ben Youssef Madrasa",
+            "url": "https://next.archnet.org/sites/2160",
+            "locator": "Description, introduction ; Events"
+          }
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Médersa Ben Youssef — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Médersa Ben Youssef",
+            "revision_id": 235542725,
+            "revision_timestamp": "2026-04-25T00:30:09Z",
+            "page_id": 661888,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=235542725",
+            "wikibase_item": "Q1560540",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-Y-HOME",
+              "title": "Médersa Ben Youssef à Marrakech",
+              "url": "https://www.medersabenyoussef.ma/",
+              "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+            },
+            {
+              "id": "S-Y-ARC",
+              "title": "Ben Youssef Madrasa",
+              "url": "https://next.archnet.org/sites/2160",
+              "locator": "Description, introduction ; Events"
+            },
+            {
+              "id": "S-Y-ARCH",
+              "title": "Architecture de la Médersa Ben Youssef",
+              "url": "https://www.medersabenyoussef.ma/architecture/",
+              "locator": "Bois sculpté ; Zellige ; Plâtre sculpté ; Plan, salle de prière et patio"
+            }
+          ]
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1560540:2026-12-03:Y03",
+        "document_id": "reviewed:Q1560540:2026-12-03",
+        "site_id": "Q1560540",
+        "claim_id": "Y03",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "Y03",
+          "architecture"
+        ],
+        "start": 369,
+        "end": 539,
+        "text": "Les décors de la Médersa Ben Youssef associent notamment zellige, plâtre sculpté et bois de cèdre travaillé. Ils ornent les espaces autour du patio et la salle de prière.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-Y-ARCH"
+        ],
+        "reviewed_facet": "architecture",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-Y-ARCH",
+            "title": "Architecture de la Médersa Ben Youssef",
+            "url": "https://www.medersabenyoussef.ma/architecture/",
+            "locator": "Bois sculpté ; Zellige ; Plâtre sculpté ; Plan, salle de prière et patio"
+          }
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Médersa Ben Youssef — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Médersa Ben Youssef",
+            "revision_id": 235542725,
+            "revision_timestamp": "2026-04-25T00:30:09Z",
+            "page_id": 661888,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=235542725",
+            "wikibase_item": "Q1560540",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-Y-HOME",
+              "title": "Médersa Ben Youssef à Marrakech",
+              "url": "https://www.medersabenyoussef.ma/",
+              "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+            },
+            {
+              "id": "S-Y-ARC",
+              "title": "Ben Youssef Madrasa",
+              "url": "https://next.archnet.org/sites/2160",
+              "locator": "Description, introduction ; Events"
+            },
+            {
+              "id": "S-Y-ARCH",
+              "title": "Architecture de la Médersa Ben Youssef",
+              "url": "https://www.medersabenyoussef.ma/architecture/",
+              "locator": "Bois sculpté ; Zellige ; Plâtre sculpté ; Plan, salle de prière et patio"
+            }
+          ]
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1560540:2026-12-03:Y01",
+        "document_id": "reviewed:Q1560540:2026-12-03",
+        "site_id": "Q1560540",
+        "claim_id": "Y01",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "Y01",
+          "period_patron"
+        ],
+        "start": 0,
+        "end": 191,
+        "text": "L’édifice saadien de la Médersa Ben Youssef est daté de 1564–1565 et associé au sultan Abdallah el-Ghalib comme commanditaire. Le souverain n’est pas identifié comme un architecte individuel.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-Y-HOME",
+          "S-Y-ARC",
+          "S-Y-HAB"
+        ],
+        "reviewed_facet": "period_patron",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-Y-HOME",
+            "title": "Médersa Ben Youssef à Marrakech",
+            "url": "https://www.medersabenyoussef.ma/",
+            "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+          },
+          {
+            "id": "S-Y-ARC",
+            "title": "Ben Youssef Madrasa",
+            "url": "https://next.archnet.org/sites/2160",
+            "locator": "Description, introduction ; Events"
+          }
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Médersa Ben Youssef — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Médersa Ben Youssef",
+            "revision_id": 235542725,
+            "revision_timestamp": "2026-04-25T00:30:09Z",
+            "page_id": 661888,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=235542725",
+            "wikibase_item": "Q1560540",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-Y-HOME",
+              "title": "Médersa Ben Youssef à Marrakech",
+              "url": "https://www.medersabenyoussef.ma/",
+              "locator": "A propos ; compteur Chambres ; mention de propriété en pied de page"
+            },
+            {
+              "id": "S-Y-ARC",
+              "title": "Ben Youssef Madrasa",
+              "url": "https://next.archnet.org/sites/2160",
+              "locator": "Description, introduction ; Events"
+            },
+            {
+              "id": "S-Y-ARCH",
+              "title": "Architecture de la Médersa Ben Youssef",
+              "url": "https://www.medersabenyoussef.ma/architecture/",
+              "locator": "Bois sculpté ; Zellige ; Plâtre sculpté ; Plan, salle de prière et patio"
+            }
+          ]
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "Combien de chambres et quelle capacité d’accueil avait Ben Youssef ?",
+      "base_query": "À propos du monument « Médersa Ben Youssef » : Combien de chambres et quelle capacité d’accueil avait Ben Youssef ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "Combien de chambres ?",
+          "kind": "generic",
+          "query": "À propos du monument « Médersa Ben Youssef » : Combien de chambres ?"
+        },
+        {
+          "facet_id": "F2",
+          "question": "quelle capacité d’accueil avait Ben Youssef ?",
+          "kind": "generic",
+          "query": "À propos du monument « Médersa Ben Youssef » : quelle capacité d’accueil avait Ben Youssef ?"
+        }
+      ],
+      "compound": true,
+      "split_method": "bounded_french_syntax_rules",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v3_reviewed",
+    "prompt_version": "verified_source_spans_v3_reviewed",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": true,
+    "raw_response": "{\"answers\": [{\"facet_id\": \"F1\", \"status\": \"insufficient_sources\", \"sentence_ids\": []}, {\"facet_id\": \"F2\", \"status\": \"insufficient_sources\", \"sentence_ids\": []}]}",
+    "usage": {
+      "completion_tokens": 56,
+      "prompt_tokens": 673,
+      "total_tokens": 729,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 673,
+      "prompt_ms": 3504.731,
+      "prompt_per_token_ms": 5.207624071322437,
+      "prompt_per_second": 192.0261497958046,
+      "predicted_n": 56,
+      "predicted_ms": 4191.963,
+      "predicted_per_token_ms": 76.21750909090909,
+      "predicted_per_second": 13.120344812203735
+    },
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas de répondre à cette partie de la question.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources",
+      "F2": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 7.792376400029752
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": 0.0,
+  "status_matches_target": false,
+  "wall_seconds": 7.794245099998079
+}

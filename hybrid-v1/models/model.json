@@ -1,0 +1,10 @@
+{
+  "repository": "mradermacher/Qwen3-Embedding-0.6B-GGUF",
+  "revision": "8c605f43dcb0b43cf6e4afc7203888d912a67ace",
+  "filename": "Qwen3-Embedding-0.6B.Q8_0.gguf",
+  "sha256": "e40d4a708d0b324fc133bae547bd64dec79edb885410ef262c1e5c2efb2050b3",
+  "license": "apache-2.0",
+  "base_model": "Qwen/Qwen3-Embedding-0.6B",
+  "size": 639151072,
+  "pooling": "last"
+}

@@ -1,0 +1,261 @@
+{
+  "case_id": "b07",
+  "site_id": "Q2465115",
+  "question": "Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais ?",
+  "relevant_claim_ids": [
+    "B01",
+    "B02",
+    "B03"
+  ],
+  "expected_answer_fr": "Si Moussa est associé au noyau ancien ; Ba Ahmed commande les agrandissements ; El Mekki intervient comme architecte dans cette seconde phase.",
+  "expected_status": "answered",
+  "generation_format": "verified_source_spans_v2_scoped",
+  "result": {
+    "question": "Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B02",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B02",
+          "patron"
+        ],
+        "start": 232,
+        "end": 422,
+        "text": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-MC",
+          "S-B-ARC",
+          "S-B-RAP"
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B03",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B03",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B03",
+          "architect"
+        ],
+        "start": 424,
+        "end": 697,
+        "text": "L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-MJCC",
+          "S-B-RAP",
+          "S-B-ARC"
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B04",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B04",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B04",
+          "purpose"
+        ],
+        "start": 699,
+        "end": 906,
+        "text": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MC"
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B01",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B01",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B01",
+          "period"
+        ],
+        "start": 0,
+        "end": 230,
+        "text": "Le noyau ancien du Palais de la Bahia est associé à Si Moussa au XIXe siècle. Une partie de ce premier ensemble est datée de 1866–1867 par les inscriptions rapportées ; cette date ne couvre pas tous les agrandissements ultérieurs.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-RAP"
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais ?",
+      "base_query": "À propos du monument « Palais El Bahia » : Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais  ?",
+          "kind": "generic",
+          "query": "À propos du monument « Palais El Bahia » : Quelle différence entre Si Moussa, Ba Ahmed et El Mekki dans la construction du palais  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v2_scoped",
+    "prompt_version": "verified_source_spans_v2_scoped",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": true,
+    "raw_response": "{\"answers\": [{\"facet_id\": \"F1\", \"status\": \"insufficient_sources\", \"sentence_ids\": []}]\n}",
+    "usage": {
+      "completion_tokens": 34,
+      "prompt_tokens": 705,
+      "total_tokens": 739,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 705,
+      "prompt_ms": 3722.694,
+      "prompt_per_token_ms": 5.2804170212765955,
+      "prompt_per_second": 189.37898199529698,
+      "predicted_n": 34,
+      "predicted_ms": 3265.427,
+      "predicted_per_token_ms": 98.95233333333334,
+      "predicted_per_second": 10.105875893106782
+    },
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas de répondre à cette partie de la question.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 7.074470899999142
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": 0.0,
+  "status_matches_target": false,
+  "wall_seconds": 7.0762460000114515
+}

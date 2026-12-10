@@ -1,0 +1,17 @@
+{
+  "retrieved_on": "2026-12-03",
+  "method": "GitHub connected read-only fetch; no repository changes",
+  "repository": "RayaneRZ24/PatrimoTrip-AI",
+  "branch": "main",
+  "files": [
+    {
+      "path": "datasets/morocco-source-reviews/Q1137533-stockstill-2018.json",
+      "github_blob_sha": "66094c5e89c2a539c43dd3d0e4aafba76222ccdf"
+    },
+    {
+      "path": "datasets/morocco-source-reviews/README.md",
+      "github_blob_sha": "b9353c8b774a8389c97b07534f0f8e6d970632f5"
+    }
+  ],
+  "note": "Avis précédent conservé tel que retourné par le connecteur. Le PDF original de Stockstill n'est pas présent localement; son empreinte héritée n'a pas été revérifiée."
+}

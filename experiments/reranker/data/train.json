@@ -1,0 +1,285 @@
+{
+  "split": "train",
+  "monuments": [
+    "Q243",
+    "Q1075988",
+    "Q64436",
+    "Q28785",
+    "Q188977",
+    "Q189503"
+  ],
+  "candidates": [
+    {
+      "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+      "site_id": "Q243",
+      "text": "Tour Eiffel\nConstruite en deux ans par Gustave Eiffel et ses collaborateurs pour l'Exposition universelle de Paris de 1889, célébrant le centenaire de la Révolution française, et initialement nommée « tour de 300 mètres », elle est devenue le symbole de la capitale française et un site touristique de premier plan : il s’agit du quatrième site culturel français payant le plus visité en 2016, avec 5,9 millions de visiteurs.",
+      "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "document_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e",
+      "site_id": "Q243",
+      "text": "Tour Eiffel\nLa tour Eiffel [tuʁɛfɛl] est une tour autoportante de fer puddlé de 330 m de hauteur (avec antennes) située à Paris, à l’extrémité nord-ouest du parc du Champ-de-Mars en bordure de la Seine dans le 7e arrondissement.",
+      "original_passage_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:0-1389",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240161358",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+      "site_id": "Q1075988",
+      "text": "Palais du Louvre\nLe palais du Louvre est un ancien palais royal situé dans le 1er arrondissement de Paris sur la rive droite de la Seine, entre le jardin des Tuileries et l'église Saint-Germain-l'Auxerrois.",
+      "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+      "site_id": "Q1075988",
+      "text": "Palais du Louvre\nRésidence parisienne des souverains français du Moyen Âge au Second Empire, écrin et emblème des arts en France, le palais accueille le musée du Louvre depuis le XVIIIe siècle, ainsi que le musée des Arts décoratifs et l'École du Louvre.",
+      "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "document_id": "wikipedia:Q1075988:240140490:b74a86466b190eee",
+      "site_id": "Q1075988",
+      "text": "Palais du Louvre\nD'abord forteresse dominant la Seine, accolé à l'extérieur de l'enceinte bâtie par Philippe Auguste en 1190, le château du Louvre devient la plus importante des demeures royales et de la cour sous Charles V au XIVe siècle, protégeant la bibliothèque royale et le Trésor.",
+      "original_passage_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:0-1398",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240140490",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+      "site_id": "Q64436",
+      "text": "Arc de triomphe de l'Étoile\nSa construction, décidée par l'empereur Napoléon Ier, débute en 1806 et s'achève en 1836 sous le règne de Louis-Philippe.",
+      "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "document_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf",
+      "site_id": "Q64436",
+      "text": "Arc de triomphe de l'Étoile\nL'arc de triomphe de l'Étoile, le plus souvent appelé simplement l'Arc de Triomphe, est un monument de type tétrapyle situé à Paris, en un point haut à la jonction des territoires des 8e, 16e et 17e arrondissements, notamment au sommet de l'avenue des Champs-Élysées et de l'avenue de la Grande-Armée, lesquelles constituent un grand axe est-ouest parisien partant du palais du Louvre, passant par l'obélisque de la Concorde, l'Arc de Triomphe lui-même et se terminant au loin par l'arche de la Défense.",
+      "original_passage_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:0-625",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240166169",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "document_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5",
+      "site_id": "Q28785",
+      "text": "Basilique du Sacré-Cœur de Montmartre\nLa basilique du Sacré-Cœur de Montmartre, dite du Vœu national, située au sommet de la butte Montmartre, dans le quartier de Clignancourt du 18e arrondissement de Paris (France), est un édifice religieux parisien majeur, « sanctuaire de l'adoration eucharistique et de la miséricorde divine » et propriété de la commune de Paris.",
+      "original_passage_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:0-1130",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240094093",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+      "site_id": "Q188977",
+      "text": "Hôtel des Invalides\nL'hôtel des Invalides est un monument parisien, situé dans le 7e arrondissement, dont la construction est ordonnée par Louis XIV par l'édit royal du 24 février 1670, pour accueillir les invalides de ses armées.",
+      "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "document_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52",
+      "site_id": "Q188977",
+      "text": "Hôtel des Invalides\nDemeuré fidèle à cette mission, il abrite en plus de l'Institution nationale des Invalides (INI), la cathédrale Saint-Louis des Invalides, plusieurs musées et une nécropole militaire avec notamment le tombeau de Napoléon Ier.",
+      "original_passage_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:0-1107",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240337999",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+      "site_id": "Q189503",
+      "text": "Place de la Concorde\nElle est située dans le 8e arrondissement.",
+      "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "document_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2",
+      "site_id": "Q189503",
+      "text": "Place de la Concorde\nLa place de la Concorde, initialement appelée place Louis XV puis place de la Révolution de 1792 à 1795, qui s’étend sur 7,56 hectares, est la plus grande place de Paris.",
+      "original_passage_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:0-676",
+      "citation_url": "https://fr.wikipedia.org/w/index.php?oldid=240067051",
+      "license": "CC BY-SA 4.0"
+    }
+  ],
+  "queries": [
+    {
+      "query_id": "Q243-1",
+      "site_id": "Q243",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_ids": [
+        "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+      ],
+      "verified_quote": "pour l'Exposition universelle de Paris de 1889"
+    },
+    {
+      "query_id": "Q243-2",
+      "site_id": "Q243",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_ids": [
+        "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+      ],
+      "verified_quote": "de 330 m de hauteur (avec antennes)"
+    },
+    {
+      "query_id": "Q243-3",
+      "site_id": "Q243",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_ids": [
+        "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+      ],
+      "verified_quote": "célébrant le centenaire de la Révolution française"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "site_id": "Q1075988",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_ids": [
+        "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+      ],
+      "verified_quote": "ancien palais royal"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "site_id": "Q1075988",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_ids": [
+        "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+      ],
+      "verified_quote": "le musée des Arts décoratifs et l'École du Louvre"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "site_id": "Q1075988",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_ids": [
+        "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+      ],
+      "verified_quote": "D'abord forteresse dominant la Seine"
+    },
+    {
+      "query_id": "Q64436-1",
+      "site_id": "Q64436",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_ids": [
+        "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+      ],
+      "verified_quote": "décidée par l'empereur Napoléon Ier"
+    },
+    {
+      "query_id": "Q64436-2",
+      "site_id": "Q64436",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_ids": [
+        "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+      ],
+      "verified_quote": "des 8e, 16e et 17e arrondissements"
+    },
+    {
+      "query_id": "Q64436-3",
+      "site_id": "Q64436",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_ids": [
+        "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+      ],
+      "verified_quote": "débute en 1806 et s'achève en 1836"
+    },
+    {
+      "query_id": "Q28785-1",
+      "site_id": "Q28785",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_ids": [
+        "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+      ],
+      "verified_quote": "au sommet de la butte Montmartre"
+    },
+    {
+      "query_id": "Q28785-2",
+      "site_id": "Q28785",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_ids": [
+        "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+      ],
+      "verified_quote": "dans le quartier de Clignancourt du 18e arrondissement"
+    },
+    {
+      "query_id": "Q28785-3",
+      "site_id": "Q28785",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_ids": [
+        "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+      ],
+      "verified_quote": "dite du Vœu national"
+    },
+    {
+      "query_id": "Q188977-1",
+      "site_id": "Q188977",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_ids": [
+        "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+      ],
+      "verified_quote": "pour accueillir les invalides de ses armées"
+    },
+    {
+      "query_id": "Q188977-2",
+      "site_id": "Q188977",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_ids": [
+        "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+      ],
+      "verified_quote": "notamment le tombeau de Napoléon Ier"
+    },
+    {
+      "query_id": "Q188977-3",
+      "site_id": "Q188977",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_ids": [
+        "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+      ],
+      "verified_quote": "par l'édit royal du 24 février 1670"
+    },
+    {
+      "query_id": "Q189503-1",
+      "site_id": "Q189503",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_ids": [
+        "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a"
+      ],
+      "verified_quote": "Elle est située dans le 8e arrondissement"
+    },
+    {
+      "query_id": "Q189503-2",
+      "site_id": "Q189503",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_ids": [
+        "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0"
+      ],
+      "verified_quote": "est la plus grande place de Paris"
+    },
+    {
+      "query_id": "Q189503-3",
+      "site_id": "Q189503",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_ids": [
+        "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0"
+      ],
+      "verified_quote": "initialement appelée place Louis XV puis place de la Révolution"
+    }
+  ]
+}

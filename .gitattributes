@@ -13,3 +13,15 @@
 *.zip binary
 
 *.ttf binary
+
+# Preserve exact bytes for hash-verified corpus, snapshots, backups and provenance manifests
+backups/2026-12-03-before-integration/** -text -eol
+hybrid-v1/extensions/marrakech/corpus/** -text -eol
+morocco-marrakech-v1/.gitignore -text -eol
+morocco-marrakech-v1/reviewed-rag-v1/** -text -eol
+morocco-marrakech-v1/source-reviews/original-files.json -text -eol
+morocco-marrakech-v1/text-snapshots/** -text -eol
+morocco-marrakech-v1/results/** -text -eol
+experiments/reranker/data/** -text -eol
+experiments/reranker/data-expanded/** -text -eol
+experiments/reranker/results/** -text -eol

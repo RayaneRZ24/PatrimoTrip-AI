@@ -1,0 +1,276 @@
+{
+  "case_id": "b05",
+  "site_id": "Q2465115",
+  "question": "La surface de la Bahia est-elle de 8 hectares ou de 8 000 m² ?",
+  "relevant_claim_ids": [
+    "B05"
+  ],
+  "expected_answer_fr": "Le rapport de 2025 annonce 8 ha dont 37 000 m² couverts ; le périmètre des 8 000 m² de Wikipédia n’est pas établi.",
+  "expected_status": "qualified",
+  "generation_format": "verified_source_spans_v2_scoped",
+  "result": {
+    "question": "La surface de la Bahia est-elle de 8 hectares ou de 8 000 m² ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B05",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B05",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B05",
+          "area"
+        ],
+        "start": 908,
+        "end": 1208,
+        "text": "Le rapport marocain de restauration de novembre 2025 indique, pour le Palais de la Bahia, une superficie de 8 hectares dont 37 000 m² couverts. La portée des 8 000 m² cités ailleurs dans l’instantané Wikipédia reste non établie ; il ne faut pas assimiler les deux chiffres à une même surface mesurée.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-B-RAP",
+          "S-B-MC"
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B06",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B06",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B06",
+          "architecture"
+        ],
+        "start": 1210,
+        "end": 1406,
+        "text": "Le Palais de la Bahia réunit des cours, des jardins et des salles aux décors de zellige, de stuc et de bois travaillé. Le développement par ajouts successifs explique son organisation irrégulière.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MJCC",
+          "S-B-MC"
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B04",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B04",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B04",
+          "purpose"
+        ],
+        "start": 699,
+        "end": 906,
+        "text": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-ARC",
+          "S-B-MC"
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      },
+      {
+        "passage_id": "reviewed:Q2465115:2026-12-03:B02",
+        "document_id": "reviewed:Q2465115:2026-12-03",
+        "site_id": "Q2465115",
+        "claim_id": "B02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "../../source-reviews/reviews.json",
+        "section_path": [
+          "B02",
+          "patron"
+        ],
+        "start": 232,
+        "end": 422,
+        "text": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+        "requires_qualification": false,
+        "evidence_source_ids": [
+          "S-B-MC",
+          "S-B-ARC",
+          "S-B-RAP"
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Palais de la Bahia — synthèse historique revue",
+          "url": "../../source-reviews/reviews.json",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Palais de la Bahia",
+            "revision_id": 240172151,
+            "revision_timestamp": "2026-10-07T22:57:06Z",
+            "page_id": 726684,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+            "wikibase_item": "Q2465115",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original."
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "La surface de la Bahia est-elle de 8 hectares ou de 8 000 m² ?",
+      "base_query": "À propos du monument « Palais El Bahia » : La surface de la Bahia est-elle de 8 hectares ou de 8 000 m² ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "La surface de la Bahia est-elle de 8 hectares ou de 8 000 m²  ?",
+          "kind": "generic",
+          "query": "À propos du monument « Palais El Bahia » : La surface de la Bahia est-elle de 8 hectares ou de 8 000 m²  ?"
+        }
+      ],
+      "compound": false,
+      "split_method": "single_query_fallback",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v2_scoped",
+    "prompt_version": "verified_source_spans_v2_scoped",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": true,
+    "raw_response": "{\"answers\": [{\"facet_id\": \"F1\", \"status\": \"answered\", \"sentence_ids\": [\"S1.1\"]}]\n}",
+    "usage": {
+      "completion_tokens": 36,
+      "prompt_tokens": 711,
+      "total_tokens": 747,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 711,
+      "prompt_ms": 3621.725,
+      "prompt_per_token_ms": 5.093846694796062,
+      "prompt_per_second": 196.31529174633636,
+      "predicted_n": 36,
+      "predicted_ms": 3131.917,
+      "predicted_per_token_ms": 89.48334285714286,
+      "predicted_per_second": 11.175264223157892
+    },
+    "answer": {
+      "status": "answered",
+      "answer": "« Le rapport marocain de restauration de novembre 2025 indique, pour le Palais de la Bahia, une superficie de 8 hectares dont 37 000 m² couverts. » [S1]",
+      "citations": [
+        "S1"
+      ]
+    },
+    "facet_statuses": {
+      "F1": "answered"
+    },
+    "review_claims": [
+      {
+        "text": "Le rapport marocain de restauration de novembre 2025 indique, pour le Palais de la Bahia, une superficie de 8 hectares dont 37 000 m² couverts.",
+        "citations": [
+          "S1"
+        ],
+        "facet_id": "F1",
+        "quote_verified": true,
+        "source_span": {
+          "start": 0,
+          "end": 143
+        }
+      }
+    ],
+    "reference_checks_passed": true,
+    "all_facets_answered": true,
+    "exact_quotes_verified": true,
+    "total_seconds": 6.830696899967734
+  },
+  "cited_claim_ids": [
+    "B05"
+  ],
+  "annotated_evidence_coverage": 1.0,
+  "status_matches_target": true,
+  "wall_seconds": 6.832064800022636
+}

@@ -1,0 +1,24 @@
+{
+  "version": "visual_candidates_v1",
+  "application_enabled": false,
+  "selection_policy": "2 new references, 1 calibration, 2 heldout per site; distinct credited author groups; original seed kept separately",
+  "photos": [],
+  "failures": [
+    {
+      "site_id": "Q1137533",
+      "error": "Insufficient distinct-author candidates in the first category page",
+      "accepted": 0
+    },
+    {
+      "site_id": "Q2465115",
+      "error": "Insufficient distinct-author candidates in the first category page",
+      "accepted": 0
+    },
+    {
+      "site_id": "Q1560540",
+      "error": "Insufficient distinct-author candidates in the first category page",
+      "accepted": 0
+    }
+  ],
+  "identity_review_complete": false
+}

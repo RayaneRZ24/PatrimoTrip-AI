@@ -1,0 +1,337 @@
+{
+  "case_id": "k05",
+  "site_id": "Q1137533",
+  "question": "Quel architecte a conçu la Koutoubia et quand le minaret a-t-il été achevé ?",
+  "relevant_claim_ids": [
+    "K05"
+  ],
+  "expected_answer_fr": "Ces deux informations ne sont pas établies par le corpus revu ; ne pas remplacer le nom d’architecte par celui du commanditaire.",
+  "expected_status": "insufficient_sources",
+  "generation_format": "verified_source_spans_v3_reviewed",
+  "result": {
+    "question": "Quel architecte a conçu la Koutoubia et quand le minaret a-t-il été achevé ?",
+    "evidence": [
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K05",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K05",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "K05",
+          "architect"
+        ],
+        "start": 882,
+        "end": 1083,
+        "text": "Le corpus revu n’établit pas le nom d’un architecte individuel de la Koutoubia, ni la date exacte d’achèvement de son minaret. Abdelmoumen est identifié comme commanditaire dans la chronologie retenue.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "reviewed_facet": "architect",
+        "answerability": "unestablished",
+        "review_sources": [
+          {
+            "id": "S-K-STOCK",
+            "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+            "url": "https://next.archnet.org/publications/14532",
+            "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+          }
+        ],
+        "citation_id": "S1",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-K-STOCK",
+              "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+              "url": "https://next.archnet.org/publications/14532",
+              "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+            }
+          ]
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K01",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K01",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "K01",
+          "period_patron"
+        ],
+        "start": 0,
+        "end": 209,
+        "text": "Selon la reconstitution d’Abbey Stockstill publiée en 2018, le premier chantier de la Koutoubia commence en 1147 sous le patronage d’Abdelmoumen. La Koutoubia est un complexe religieux almohade du XIIe siècle.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "reviewed_facet": "period_patron",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-K-STOCK",
+            "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+            "url": "https://next.archnet.org/publications/14532",
+            "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+          }
+        ],
+        "citation_id": "S2",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-K-STOCK",
+              "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+              "url": "https://next.archnet.org/publications/14532",
+              "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+            }
+          ]
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K02",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K02",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "K02",
+          "completion"
+        ],
+        "start": 211,
+        "end": 405,
+        "text": "Dans la chronologie approximative proposée par Stockstill, une seconde salle de la Koutoubia s’ajoute une dizaine d’années après la première. Les dates exactes d’achèvement ne sont pas établies.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "reviewed_facet": "completion",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-K-STOCK",
+            "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+            "url": "https://next.archnet.org/publications/14532",
+            "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+          }
+        ],
+        "citation_id": "S3",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-K-STOCK",
+              "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+              "url": "https://next.archnet.org/publications/14532",
+              "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+            }
+          ]
+        }
+      },
+      {
+        "passage_id": "reviewed:Q1137533:2026-12-03:K03",
+        "document_id": "reviewed:Q1137533:2026-12-03",
+        "site_id": "Q1137533",
+        "claim_id": "K03",
+        "source_type": "reviewed_editorial",
+        "license": "CC BY-SA 4.0",
+        "citation_url": "",
+        "section_path": [
+          "K03",
+          "coexistence"
+        ],
+        "start": 407,
+        "end": 633,
+        "text": "Stockstill rapporte des indices de coexistence matérielle des deux salles de la Koutoubia au moins jusqu’au XVIIe siècle. Cela ne suffit pas à affirmer qu’elles fonctionnaient alors simultanément comme deux mosquées de prière.",
+        "requires_qualification": true,
+        "evidence_source_ids": [
+          "S-K-STOCK"
+        ],
+        "reviewed_facet": "coexistence",
+        "answerability": "documented",
+        "review_sources": [
+          {
+            "id": "S-K-STOCK",
+            "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+            "url": "https://next.archnet.org/publications/14532",
+            "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+          }
+        ],
+        "citation_id": "S4",
+        "source": {
+          "type": "reviewed_editorial",
+          "title": "Mosquée Koutoubia — synthèse historique revue",
+          "url": "",
+          "license": "CC BY-SA 4.0",
+          "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+          "original_source": {
+            "type": "wikipedia",
+            "title": "Mosquée Koutoubia",
+            "revision_id": 240407324,
+            "revision_timestamp": "2026-10-15T20:09:58Z",
+            "page_id": 356418,
+            "url": "https://fr.wikipedia.org/w/index.php?oldid=240407324",
+            "wikibase_item": "Q1137533",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+            "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+            "review_status": "pending_historical_review"
+          },
+          "review_date": "2026-12-03",
+          "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+          "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+          "review_sources": [
+            {
+              "id": "S-K-STOCK",
+              "title": "A Tale of Two Mosques Marrakesh’s Masjid al Jami al Kutubiyya",
+              "url": "https://next.archnet.org/publications/14532",
+              "locator": "pages imprimées 65–67 et 73 ; revue héritée pour les autres pages"
+            }
+          ]
+        }
+      }
+    ],
+    "plan": {
+      "version": "facet_coverage_v2",
+      "question": "Quel architecte a conçu la Koutoubia et quand le minaret a-t-il été achevé ?",
+      "base_query": "À propos du monument « Mosquée Koutoubia » : Quel architecte a conçu la Koutoubia et quand le minaret a-t-il été achevé ?",
+      "facets": [
+        {
+          "facet_id": "F1",
+          "question": "Quel architecte a conçu la Koutoubia ?",
+          "kind": "designer",
+          "query": "À propos du monument « Mosquée Koutoubia » : Quel architecte a conçu la Koutoubia ?\nTermes de recherche : architecte conception conçu auteur"
+        },
+        {
+          "facet_id": "F2",
+          "question": "quand le minaret a-t-il été achevé ?",
+          "kind": "date",
+          "query": "À propos du monument « Mosquée Koutoubia » : quand le minaret a-t-il été achevé ?\nTermes de recherche : année date construction début inauguration"
+        }
+      ],
+      "compound": true,
+      "split_method": "bounded_french_syntax_rules",
+      "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+    },
+    "generation_format": "verified_source_spans_v3_reviewed",
+    "prompt_version": "source_selection_v3",
+    "prompt_sha256": "6febc883b4fd015d678e08671b1708aff0c4fe87541f21f1363cd55025f5545e",
+    "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+    "model_called": true,
+    "raw_response": "{\n  \"answers\": [\n    {\n      \"facet_id\": \"F1\",\n      \"status\": \"insufficient_sources\",\n      \"sentence_ids\": []\n    },\n    {\n      \"facet_id\": \"F2\",\n      \"status\": \"insufficient_sources\",\n      \"sentence_ids\": []\n    }\n  ]\n}",
+    "usage": {
+      "completion_tokens": 87,
+      "prompt_tokens": 732,
+      "total_tokens": 819,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "timings": {
+      "cache_n": 0,
+      "prompt_n": 732,
+      "prompt_ms": 4186.289,
+      "prompt_per_token_ms": 5.718974043715846,
+      "prompt_per_second": 174.85653761601267,
+      "predicted_n": 87,
+      "predicted_ms": 7463.439,
+      "predicted_per_token_ms": 86.78417441860465,
+      "predicted_per_second": 11.522838198315815
+    },
+    "answer": {
+      "status": "insufficient_sources",
+      "answer": "Les extraits disponibles ne permettent pas d’identifier avec certitude l’architecte demandé. Un commanditaire ou un restaurateur ne doit pas être présenté comme l’architecte d’origine.\nLes extraits disponibles ne permettent pas de répondre à cette partie de la question.",
+      "citations": []
+    },
+    "facet_statuses": {
+      "F1": "insufficient_sources",
+      "F2": "insufficient_sources"
+    },
+    "review_claims": [],
+    "reference_checks_passed": true,
+    "all_facets_answered": false,
+    "exact_quotes_verified": true,
+    "total_seconds": 11.676171900006011
+  },
+  "cited_claim_ids": [],
+  "annotated_evidence_coverage": 0.0,
+  "status_matches_target": true,
+  "wall_seconds": 11.687678100017365
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "baseline-v1",
+  "real_local_model": true,
+  "cases_completed": 21,
+  "cases_expected": 21,
+  "errors": 0,
+  "reference_failures": 0,
+  "model_calls": 15,
+  "status_target_matches": 11,
+  "median_seconds": 6.62179040000774,
+  "p95_seconds": 10.37469670001883,
+  "server_left_running": false,
+  "semantic_review_complete": false,
+  "dataset": "development controls; cannot estimate general accuracy"
+}

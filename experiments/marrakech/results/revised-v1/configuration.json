@@ -1,0 +1,13 @@
+{
+  "stage": "revised-v1",
+  "model": "models\\qwen3.5-4b\\Qwen3.5-4B-Q4_K_M.gguf",
+  "model_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+  "source_sha256": {
+    "grounded_rag.py": "610ab0f54875c931b00dbb3cd839df39c1b82d21d5f05549ba9b085dfc0e0b2c",
+    "facet_rag.py": "9f2ebe5160882f9781a840df876ec822929af3dd389efba08fde9849f1667e62",
+    "hybrid.py": "a494163d870f42ad53b3b089a8df7614fbdd9c0850bce2a89c129649f6d9fb2a"
+  },
+  "dataset_role": "development_control_set_not_held_out",
+  "retrieval": "site-filtered BM25; no dense inference",
+  "review_status": "automated traceability and annotated passage coverage; manual semantics still required"
+}

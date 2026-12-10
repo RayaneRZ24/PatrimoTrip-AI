@@ -1,0 +1,35 @@
+{
+  "repo": "Xenova/dinov2-small",
+  "revision": "c2bb04a51fab207c420665f1946016107bffc701",
+  "license": "apache-2.0",
+  "files": [
+    {
+      "file": "config.json",
+      "size": 899,
+      "algorithm": "git_blob_sha1",
+      "digest": "a1c56096127d92e96cfcdab9e7b9b1935686b3ec"
+    },
+    {
+      "file": "preprocessor_config.json",
+      "size": 436,
+      "algorithm": "git_blob_sha1",
+      "digest": "ff5b47c2edcd1d3556d63c01a65d93b58b9efce1"
+    },
+    {
+      "file": "onnx/model.onnx",
+      "size": 88459888,
+      "algorithm": "sha256",
+      "digest": "83141175ec78b4ff9a2bb58a4c7c264ba0054d1c2e122e5a8114b79a8d4179ea"
+    }
+  ],
+  "conversion_declared_license": null,
+  "license_basis": "verified_upstream_card_and_conversion_link",
+  "license_evidence": {
+    "upstream_repo": "facebook/dinov2-small",
+    "upstream_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "upstream_license": "apache-2.0",
+    "conversion_revision": "c2bb04a51fab207c420665f1946016107bffc701",
+    "conversion_card_git_blob": "d57d0ea485c12ffc23e343f712ff42ad2299627f",
+    "conversion_card_sha256": "ea1afddaff5c0cd2ede615ebea4935e9a78d7b39f1e0182dc05667b2e94d6c3e"
+  }
+}

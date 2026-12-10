@@ -1,0 +1,778 @@
+[
+  {
+    "check_id": "agent_bahia",
+    "result": {
+      "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+      "agent_action": {
+        "action": "answer_heritage",
+        "site_id": "Q2465115",
+        "duration_minutes": 240,
+        "max_stops": 4,
+        "visit_minutes": 30
+      },
+      "tool_trace": [
+        {
+          "name": "heritage_evidence",
+          "arguments": {
+            "site_id": "Q2465115",
+            "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?"
+          },
+          "executed": true
+        }
+      ],
+      "status": "answered",
+      "model_proposed_action": {
+        "action": "clarify",
+        "site_id": "Q2465115",
+        "duration_minutes": 240,
+        "max_stops": 4,
+        "visit_minutes": 30
+      },
+      "routing_override": "Known explicit site and historical question: consult documentary evidence before asking for clarification.",
+      "site_name": "Palais El Bahia",
+      "site_id": "Q2465115",
+      "context_origin": "selected",
+      "answer": {
+        "status": "answered",
+        "answer": "« L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa. » [S1]",
+        "citations": [
+          "S1"
+        ]
+      },
+      "evidence": [
+        {
+          "passage_id": "reviewed:Q2465115:2026-12-03:B03",
+          "document_id": "reviewed:Q2465115:2026-12-03",
+          "site_id": "Q2465115",
+          "claim_id": "B03",
+          "source_type": "reviewed_editorial",
+          "license": "CC BY-SA 4.0",
+          "citation_url": "",
+          "section_path": [
+            "B03",
+            "architect"
+          ],
+          "start": 424,
+          "end": 697,
+          "text": "L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa.",
+          "requires_qualification": false,
+          "evidence_source_ids": [
+            "S-B-MJCC",
+            "S-B-RAP",
+            "S-B-ARC"
+          ],
+          "reviewed_facet": "architect",
+          "answerability": "documented",
+          "review_sources": [
+            {
+              "id": "S-B-MJCC",
+              "title": "Travaux de réhabilitation",
+              "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+              "locator": "Structures d’accueil Marrakech, Palais Bahia"
+            },
+            {
+              "id": "S-B-RAP",
+              "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+              "url": "https://whc.unesco.org/document/223851",
+              "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+            },
+            {
+              "id": "S-B-ARC",
+              "title": "Bahia Palace",
+              "url": "https://next.archnet.org/sites/2843",
+              "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+            }
+          ],
+          "citation_id": "S1",
+          "source": {
+            "type": "reviewed_editorial",
+            "title": "Palais de la Bahia — synthèse historique revue",
+            "url": "",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+            "original_source": {
+              "type": "wikipedia",
+              "title": "Palais de la Bahia",
+              "revision_id": 240172151,
+              "revision_timestamp": "2026-10-07T22:57:06Z",
+              "page_id": 726684,
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+              "wikibase_item": "Q2465115",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+              "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+              "review_status": "pending_historical_review"
+            },
+            "review_date": "2026-12-03",
+            "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+            "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+            "review_sources": [
+              {
+                "id": "S-B-ARC",
+                "title": "Bahia Palace",
+                "url": "https://next.archnet.org/sites/2843",
+                "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+              },
+              {
+                "id": "S-B-RAP",
+                "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                "url": "https://whc.unesco.org/document/223851",
+                "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+              },
+              {
+                "id": "S-B-MC",
+                "title": "Palais El Bahia",
+                "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                "locator": "Description"
+              },
+              {
+                "id": "S-B-MJCC",
+                "title": "Travaux de réhabilitation",
+                "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                "locator": "Structures d’accueil Marrakech, Palais Bahia"
+              }
+            ]
+          }
+        },
+        {
+          "passage_id": "reviewed:Q2465115:2026-12-03:B04",
+          "document_id": "reviewed:Q2465115:2026-12-03",
+          "site_id": "Q2465115",
+          "claim_id": "B04",
+          "source_type": "reviewed_editorial",
+          "license": "CC BY-SA 4.0",
+          "citation_url": "",
+          "section_path": [
+            "B04",
+            "purpose"
+          ],
+          "start": 699,
+          "end": 906,
+          "text": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+          "requires_qualification": false,
+          "evidence_source_ids": [
+            "S-B-ARC",
+            "S-B-MC"
+          ],
+          "reviewed_facet": "purpose",
+          "answerability": "documented",
+          "review_sources": [
+            {
+              "id": "S-B-ARC",
+              "title": "Bahia Palace",
+              "url": "https://next.archnet.org/sites/2843",
+              "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+            },
+            {
+              "id": "S-B-MC",
+              "title": "Palais El Bahia",
+              "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+              "locator": "Description"
+            }
+          ],
+          "citation_id": "S2",
+          "source": {
+            "type": "reviewed_editorial",
+            "title": "Palais de la Bahia — synthèse historique revue",
+            "url": "",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+            "original_source": {
+              "type": "wikipedia",
+              "title": "Palais de la Bahia",
+              "revision_id": 240172151,
+              "revision_timestamp": "2026-10-07T22:57:06Z",
+              "page_id": 726684,
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+              "wikibase_item": "Q2465115",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+              "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+              "review_status": "pending_historical_review"
+            },
+            "review_date": "2026-12-03",
+            "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+            "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+            "review_sources": [
+              {
+                "id": "S-B-ARC",
+                "title": "Bahia Palace",
+                "url": "https://next.archnet.org/sites/2843",
+                "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+              },
+              {
+                "id": "S-B-RAP",
+                "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                "url": "https://whc.unesco.org/document/223851",
+                "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+              },
+              {
+                "id": "S-B-MC",
+                "title": "Palais El Bahia",
+                "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                "locator": "Description"
+              },
+              {
+                "id": "S-B-MJCC",
+                "title": "Travaux de réhabilitation",
+                "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                "locator": "Structures d’accueil Marrakech, Palais Bahia"
+              }
+            ]
+          }
+        },
+        {
+          "passage_id": "reviewed:Q2465115:2026-12-03:B02",
+          "document_id": "reviewed:Q2465115:2026-12-03",
+          "site_id": "Q2465115",
+          "claim_id": "B02",
+          "source_type": "reviewed_editorial",
+          "license": "CC BY-SA 4.0",
+          "citation_url": "",
+          "section_path": [
+            "B02",
+            "patron"
+          ],
+          "start": 232,
+          "end": 422,
+          "text": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+          "requires_qualification": false,
+          "evidence_source_ids": [
+            "S-B-MC",
+            "S-B-ARC",
+            "S-B-RAP"
+          ],
+          "reviewed_facet": "patron",
+          "answerability": "documented",
+          "review_sources": [
+            {
+              "id": "S-B-MC",
+              "title": "Palais El Bahia",
+              "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+              "locator": "Description"
+            },
+            {
+              "id": "S-B-ARC",
+              "title": "Bahia Palace",
+              "url": "https://next.archnet.org/sites/2843",
+              "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+            },
+            {
+              "id": "S-B-RAP",
+              "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+              "url": "https://whc.unesco.org/document/223851",
+              "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+            }
+          ],
+          "citation_id": "S3",
+          "source": {
+            "type": "reviewed_editorial",
+            "title": "Palais de la Bahia — synthèse historique revue",
+            "url": "",
+            "license": "CC BY-SA 4.0",
+            "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+            "original_source": {
+              "type": "wikipedia",
+              "title": "Palais de la Bahia",
+              "revision_id": 240172151,
+              "revision_timestamp": "2026-10-07T22:57:06Z",
+              "page_id": 726684,
+              "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+              "wikibase_item": "Q2465115",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+              "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+              "review_status": "pending_historical_review"
+            },
+            "review_date": "2026-12-03",
+            "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+            "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+            "review_sources": [
+              {
+                "id": "S-B-ARC",
+                "title": "Bahia Palace",
+                "url": "https://next.archnet.org/sites/2843",
+                "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+              },
+              {
+                "id": "S-B-RAP",
+                "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                "url": "https://whc.unesco.org/document/223851",
+                "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+              },
+              {
+                "id": "S-B-MC",
+                "title": "Palais El Bahia",
+                "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                "locator": "Description"
+              },
+              {
+                "id": "S-B-MJCC",
+                "title": "Travaux de réhabilitation",
+                "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                "locator": "Structures d’accueil Marrakech, Palais Bahia"
+              }
+            ]
+          }
+        }
+      ],
+      "grounding": {
+        "question": "À propos de Palais El Bahia : Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+        "evidence": [
+          {
+            "passage_id": "reviewed:Q2465115:2026-12-03:B03",
+            "document_id": "reviewed:Q2465115:2026-12-03",
+            "site_id": "Q2465115",
+            "claim_id": "B03",
+            "source_type": "reviewed_editorial",
+            "license": "CC BY-SA 4.0",
+            "citation_url": "",
+            "section_path": [
+              "B03",
+              "architect"
+            ],
+            "start": 424,
+            "end": 697,
+            "text": "L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa.",
+            "requires_qualification": false,
+            "evidence_source_ids": [
+              "S-B-MJCC",
+              "S-B-RAP",
+              "S-B-ARC"
+            ],
+            "reviewed_facet": "architect",
+            "answerability": "documented",
+            "review_sources": [
+              {
+                "id": "S-B-MJCC",
+                "title": "Travaux de réhabilitation",
+                "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                "locator": "Structures d’accueil Marrakech, Palais Bahia"
+              },
+              {
+                "id": "S-B-RAP",
+                "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                "url": "https://whc.unesco.org/document/223851",
+                "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+              },
+              {
+                "id": "S-B-ARC",
+                "title": "Bahia Palace",
+                "url": "https://next.archnet.org/sites/2843",
+                "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+              }
+            ],
+            "citation_id": "S1",
+            "source": {
+              "type": "reviewed_editorial",
+              "title": "Palais de la Bahia — synthèse historique revue",
+              "url": "",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+              "original_source": {
+                "type": "wikipedia",
+                "title": "Palais de la Bahia",
+                "revision_id": 240172151,
+                "revision_timestamp": "2026-10-07T22:57:06Z",
+                "page_id": 726684,
+                "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+                "wikibase_item": "Q2465115",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+                "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+                "review_status": "pending_historical_review"
+              },
+              "review_date": "2026-12-03",
+              "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+              "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+              "review_sources": [
+                {
+                  "id": "S-B-ARC",
+                  "title": "Bahia Palace",
+                  "url": "https://next.archnet.org/sites/2843",
+                  "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+                },
+                {
+                  "id": "S-B-RAP",
+                  "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                  "url": "https://whc.unesco.org/document/223851",
+                  "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+                },
+                {
+                  "id": "S-B-MC",
+                  "title": "Palais El Bahia",
+                  "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                  "locator": "Description"
+                },
+                {
+                  "id": "S-B-MJCC",
+                  "title": "Travaux de réhabilitation",
+                  "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                  "locator": "Structures d’accueil Marrakech, Palais Bahia"
+                }
+              ]
+            }
+          },
+          {
+            "passage_id": "reviewed:Q2465115:2026-12-03:B04",
+            "document_id": "reviewed:Q2465115:2026-12-03",
+            "site_id": "Q2465115",
+            "claim_id": "B04",
+            "source_type": "reviewed_editorial",
+            "license": "CC BY-SA 4.0",
+            "citation_url": "",
+            "section_path": [
+              "B04",
+              "purpose"
+            ],
+            "start": 699,
+            "end": 906,
+            "text": "Le Palais de la Bahia a servi de demeure aux vizirs Si Moussa puis Ba Ahmed et à leur entourage. Sa construction et ses agrandissements répondent à une fonction résidentielle et de représentation du pouvoir.",
+            "requires_qualification": false,
+            "evidence_source_ids": [
+              "S-B-ARC",
+              "S-B-MC"
+            ],
+            "reviewed_facet": "purpose",
+            "answerability": "documented",
+            "review_sources": [
+              {
+                "id": "S-B-ARC",
+                "title": "Bahia Palace",
+                "url": "https://next.archnet.org/sites/2843",
+                "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+              },
+              {
+                "id": "S-B-MC",
+                "title": "Palais El Bahia",
+                "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                "locator": "Description"
+              }
+            ],
+            "citation_id": "S2",
+            "source": {
+              "type": "reviewed_editorial",
+              "title": "Palais de la Bahia — synthèse historique revue",
+              "url": "",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+              "original_source": {
+                "type": "wikipedia",
+                "title": "Palais de la Bahia",
+                "revision_id": 240172151,
+                "revision_timestamp": "2026-10-07T22:57:06Z",
+                "page_id": 726684,
+                "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+                "wikibase_item": "Q2465115",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+                "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+                "review_status": "pending_historical_review"
+              },
+              "review_date": "2026-12-03",
+              "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+              "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+              "review_sources": [
+                {
+                  "id": "S-B-ARC",
+                  "title": "Bahia Palace",
+                  "url": "https://next.archnet.org/sites/2843",
+                  "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+                },
+                {
+                  "id": "S-B-RAP",
+                  "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                  "url": "https://whc.unesco.org/document/223851",
+                  "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+                },
+                {
+                  "id": "S-B-MC",
+                  "title": "Palais El Bahia",
+                  "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                  "locator": "Description"
+                },
+                {
+                  "id": "S-B-MJCC",
+                  "title": "Travaux de réhabilitation",
+                  "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                  "locator": "Structures d’accueil Marrakech, Palais Bahia"
+                }
+              ]
+            }
+          },
+          {
+            "passage_id": "reviewed:Q2465115:2026-12-03:B02",
+            "document_id": "reviewed:Q2465115:2026-12-03",
+            "site_id": "Q2465115",
+            "claim_id": "B02",
+            "source_type": "reviewed_editorial",
+            "license": "CC BY-SA 4.0",
+            "citation_url": "",
+            "section_path": [
+              "B02",
+              "patron"
+            ],
+            "start": 232,
+            "end": 422,
+            "text": "Ba Ahmed, aussi nommé Ahmed ben Moussa ou Ba Hmad, est le fils de Si Moussa. Il fait agrandir le Palais de la Bahia entre 1894 et 1900, en réunissant d’autres maisons à la demeure familiale.",
+            "requires_qualification": false,
+            "evidence_source_ids": [
+              "S-B-MC",
+              "S-B-ARC",
+              "S-B-RAP"
+            ],
+            "reviewed_facet": "patron",
+            "answerability": "documented",
+            "review_sources": [
+              {
+                "id": "S-B-MC",
+                "title": "Palais El Bahia",
+                "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                "locator": "Description"
+              },
+              {
+                "id": "S-B-ARC",
+                "title": "Bahia Palace",
+                "url": "https://next.archnet.org/sites/2843",
+                "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+              },
+              {
+                "id": "S-B-RAP",
+                "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                "url": "https://whc.unesco.org/document/223851",
+                "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+              }
+            ],
+            "citation_id": "S3",
+            "source": {
+              "type": "reviewed_editorial",
+              "title": "Palais de la Bahia — synthèse historique revue",
+              "url": "",
+              "license": "CC BY-SA 4.0",
+              "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "attribution": "Adaptation éditoriale des contributeurs de Wikipédia ; références et modifications dans provenance.json.",
+              "original_source": {
+                "type": "wikipedia",
+                "title": "Palais de la Bahia",
+                "revision_id": 240172151,
+                "revision_timestamp": "2026-10-07T22:57:06Z",
+                "page_id": 726684,
+                "url": "https://fr.wikipedia.org/w/index.php?oldid=240172151",
+                "wikibase_item": "Q2465115",
+                "license": "CC BY-SA 4.0",
+                "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "license_notice_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+                "attribution": "Contributeurs de Wikipédia ; historique accessible depuis la révision liée.",
+                "review_status": "pending_historical_review"
+              },
+              "review_date": "2026-12-03",
+              "note": "A citation to this document quotes the editorial synthesis, not the external original.",
+              "review_label": "Synthèse historique revue — formulation éditoriale, distincte des textes originaux",
+              "review_sources": [
+                {
+                  "id": "S-B-ARC",
+                  "title": "Bahia Palace",
+                  "url": "https://next.archnet.org/sites/2843",
+                  "locator": "Description, paragraphs on Dar Si Moussa and Ba Ahmed"
+                },
+                {
+                  "id": "S-B-RAP",
+                  "title": "Rapport actualisé sur les travaux de restauration post-séisme des monuments historiques de Marrakech 2024–2025",
+                  "url": "https://whc.unesco.org/document/223851",
+                  "locator": "page imprimée 16, page PDF 16 (index 15), Rapport sur les projets de restauration du palais Bahia"
+                },
+                {
+                  "id": "S-B-MC",
+                  "title": "Palais El Bahia",
+                  "url": "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia",
+                  "locator": "Description"
+                },
+                {
+                  "id": "S-B-MJCC",
+                  "title": "Travaux de réhabilitation",
+                  "url": "https://mjcs.gov.ma/fr/departements/culture/travaux-de-rehabilitation/",
+                  "locator": "Structures d’accueil Marrakech, Palais Bahia"
+                }
+              ]
+            }
+          }
+        ],
+        "plan": {
+          "version": "facet_coverage_v2",
+          "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+          "base_query": "À propos du monument « Palais El Bahia » : Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed ?",
+          "facets": [
+            {
+              "facet_id": "F1",
+              "question": "Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed  ?",
+              "kind": "designer",
+              "query": "À propos du monument « Palais El Bahia » : Quel architecte a travaillé sur les agrandissements commandés par Ba Ahmed  ?"
+            }
+          ],
+          "compound": false,
+          "split_method": "single_query_fallback",
+          "limitation": "A candidate retrieved for a facet is not proof that the facet is answered."
+        },
+        "generation_format": "verified_source_spans_v3_reviewed",
+        "prompt_version": "source_selection_v3",
+        "prompt_sha256": "715f8d1a963f6011c36bfc9b0b0a59a9c40f5b8b2cc363e915e08cff29cba035",
+        "semantic_support_review": "Exact quoted spans verified; relevance and source correctness still require review.",
+        "model_called": true,
+        "raw_response": "{\"answers\": [{\"facet_id\": \"F1\", \"status\": \"answered\", \"sentence_ids\": [\"S1.1\"]}]\n}",
+        "usage": {
+          "completion_tokens": 32,
+          "prompt_tokens": 621,
+          "total_tokens": 653,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 621,
+          "prompt_ms": 3542.832,
+          "prompt_per_token_ms": 5.705043478260869,
+          "prompt_per_second": 175.2835020119498,
+          "predicted_n": 32,
+          "predicted_ms": 2285.674,
+          "predicted_per_token_ms": 73.7314193548387,
+          "predicted_per_second": 13.562739043275638
+        },
+        "answer": {
+          "status": "answered",
+          "answer": "« L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa. » [S1]",
+          "citations": [
+            "S1"
+          ]
+        },
+        "facet_statuses": {
+          "F1": "answered"
+        },
+        "review_claims": [
+          {
+            "text": "L’architecte El Mekki, nommé Mohammed Ben Mekki Mesfioui dans le rapport marocain, intervient sur les agrandissements du Palais de la Bahia commandés par Ba Ahmed. Cette attribution ne fait pas de lui le commanditaire et n’établit pas qu’il ait conçu le noyau de Si Moussa.",
+            "citations": [
+              "S1"
+            ],
+            "facet_id": "F1",
+            "quote_verified": true,
+            "source_span": {
+              "start": 0,
+              "end": 273
+            }
+          }
+        ],
+        "reference_checks_passed": true,
+        "all_facets_answered": true,
+        "exact_quotes_verified": true,
+        "total_seconds": 5.975895599985961
+      },
+      "all_facets_answered": true,
+      "message": null
+    },
+    "real_mcp": true
+  },
+  {
+    "check_id": "agent_walk",
+    "result": {
+      "question": "Prépare une promenade culturelle de deux heures.",
+      "agent_action": {
+        "action": "plan_walk",
+        "site_id": "Q2465115",
+        "duration_minutes": 120,
+        "max_stops": 4,
+        "visit_minutes": 30
+      },
+      "tool_trace": [
+        {
+          "name": "plan_walk",
+          "arguments": {
+            "anchor_site_id": "Q2465115",
+            "duration_minutes": 120,
+            "max_stops": 4,
+            "visit_minutes": 30
+          },
+          "executed": true
+        }
+      ],
+      "status": "trip_draft",
+      "site_name": "Palais El Bahia",
+      "site_id": "Q2465115",
+      "context_origin": "selected",
+      "trip": {
+        "version": "walking_plan_v1",
+        "anchor_site_id": "Q2465115",
+        "stops": [
+          {
+            "site_id": "Q2465115",
+            "name": "Palais El Bahia",
+            "coordinates": {
+              "latitude": 31.62159167,
+              "longitude": -7.98223056,
+              "altitude": null,
+              "precision": 2.77777777778e-06,
+              "globe": "http://www.wikidata.org/entity/Q2"
+            },
+            "walking_minutes_from_previous_estimate": 0,
+            "arrival_after_minutes_estimate": 0.0,
+            "visit_minutes_assumption": 30,
+            "opening_hours_verified": false,
+            "official_links": [
+              "https://e-services.minculture.gov.ma/fr/tickets/palais-bahia"
+            ]
+          },
+          {
+            "site_id": "Q1137533",
+            "name": "Mosquée Koutoubia",
+            "coordinates": {
+              "latitude": 31.624124,
+              "longitude": -7.993541,
+              "altitude": null,
+              "precision": 1e-06,
+              "globe": "http://www.wikidata.org/entity/Q2"
+            },
+            "walking_minutes_from_previous_estimate": 19.2,
+            "arrival_after_minutes_estimate": 49.2,
+            "visit_minutes_assumption": 30,
+            "opening_hours_verified": false,
+            "official_links": []
+          }
+        ],
+        "city": "Marrakech",
+        "country": "Maroc",
+        "total_minutes_estimate": 79.2,
+        "walking_km_estimate": 1.44,
+        "available_minutes": 120,
+        "status": "draft",
+        "assumptions": [
+          "Parcours extérieur indicatif, sans vérification des horaires ni accès intérieurs.",
+          "Marche estimée à 4,5 km/h ; distance à vol d’oiseau majorée de 30 %, sans calcul de rues.",
+          "Temps sur place choisi par l’utilisateur ; tarifs et réservations non établis."
+        ],
+        "optimizer": "Exact subset dynamic programming: maximize stops then minimize estimated walking distance; open route."
+      }
+    },
+    "real_mcp": true
+  },
+  {
+    "check_id": "agent_ambiguous",
+    "result": {
+      "question": "Qui a construit ce monument ?",
+      "status": "needs_clarification",
+      "message": "De quel monument parlez-vous ? Écrivez son nom dans la question (par exemple : « Qui a conçu le Panthéon de Paris ? »), choisissez un monument ou reprenez explicitement le dernier lieu exploré.",
+      "tool_trace": [],
+      "model_called": false
+    },
+    "real_mcp": true
+  }
+]

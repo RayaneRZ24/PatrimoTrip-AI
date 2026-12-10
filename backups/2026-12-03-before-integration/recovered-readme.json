@@ -1,0 +1,5 @@
+{
+  "source_archive": "hybrid-v1.zip",
+  "archive_entry": "README.md",
+  "validation": "Archive copies of app_local.py, grounded_rag.py and agent_local.py match the saved pre-integration originals."
+}

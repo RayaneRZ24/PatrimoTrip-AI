@@ -1,0 +1,869 @@
+{
+  "role": "pilot_not_800_human_verified_examples",
+  "triplets": [
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q243-1",
+      "question": "Pourquoi la tour Eiffel a-t-elle été construite ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q243-2",
+      "question": "Quel édifice parisien en fer mesure 330 mètres avec ses antennes ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q243-3",
+      "question": "Quel symbole de la capitale fut construit en deux ans pour célébrer les cent ans de la Révolution française ?",
+      "positive_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q1075988-1",
+      "question": "Quelle était la fonction du palais du Louvre avant de devenir un lieu de musées ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q1075988-2",
+      "question": "Quel ancien palais abrite à la fois un musée des Arts décoratifs et une école consacrée aux arts ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q1075988-3",
+      "question": "Quel palais était au départ une forteresse accolée à l'enceinte de Philippe Auguste ?",
+      "positive_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q64436-1",
+      "question": "Qui a décidé la construction de l'Arc de Triomphe de l'Étoile ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q64436-2",
+      "question": "Quel monument tétrapyle se situe à la jonction des huitième, seizième et dix-septième arrondissements ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q64436-3",
+      "question": "Quel monument parisien commandé par un empereur a été construit entre 1806 et 1836 ?",
+      "positive_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q28785-1",
+      "question": "Où est située la basilique du Sacré-Cœur de Montmartre ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q28785-2",
+      "question": "Quel grand sanctuaire parisien se trouve dans Clignancourt et le dix-huitième arrondissement ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q28785-3",
+      "question": "Quelle basilique parisienne est aussi appelée le Vœu national ?",
+      "positive_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q188977-1",
+      "question": "À quoi était destiné l'hôtel des Invalides lors de sa création ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q188977-2",
+      "question": "Quel ensemble parisien abrite une nécropole militaire et le tombeau de Napoléon Ier ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q188977-3",
+      "question": "Quel établissement pour les soldats blessés fut ordonné par Louis XIV en février 1670 ?",
+      "positive_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q189503-1",
+      "question": "Dans quel arrondissement est située la place de la Concorde ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:5b90d136659a",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:657496e62480"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q28785:240094093:35120b100a4bf2e5:c6f27f79760f"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q189503-2",
+      "question": "Quelle est la plus grande place de Paris, étendue sur 7,56 hectares ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:c635c82d39ff"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:639f5322c28a"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q64436:240166169:346820cdc4fcb8cf:807bc3b48377"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:5ef1882e0031"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q188977:240337999:f264e77b6c3acf52:7f57ff2fa166"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q243:240161358:40cc6e9caff43f0e:6d8f650739e6"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:d7c56d5ca936"
+    },
+    {
+      "query_id": "Q189503-3",
+      "question": "Quelle place parisienne se nommait autrefois place Louis XV puis place de la Révolution ?",
+      "positive_id": "wikipedia:Q189503:240067051:6f801704ccdfa9a2:ec72fa1a66c0",
+      "negative_id": "wikipedia:Q1075988:240140490:b74a86466b190eee:25143cb7294d"
+    }
+  ]
+}

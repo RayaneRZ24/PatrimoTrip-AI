@@ -1,0 +1,773 @@
+{
+  "model": {
+    "repository": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "revision": "1427fd652930e4ba29e8149678df786c240d8825",
+    "license": "apache-2.0",
+    "sha256": {
+      "README.md": "474736a65d6393a060119a8dc304563af67af4d8d86ccfee4a05dd0df107fc11",
+      "config.json": "cc2cfe51aa3fd759d21d21acf5dfd6994aa67a3c9210636d22e143699d336c77",
+      "model.safetensors": "5daeca2481a76b5976a2bdc32f0a78532b6716da4f8cd3ff59460ef8d2f359b4",
+      "sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "special_tokens_map.json": "378eb3bf733eb16e65792d7e3fda5b8a4631387ca04d2015199c4d4f22ae554d",
+      "tokenizer.json": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+      "tokenizer_config.json": "e7fbfbfa6347b4e414c1cee50d142e2c2f9a895dad68b068ae83a8b564c3837e"
+    },
+    "remote_code": false,
+    "inference_and_training": "local"
+  },
+  "torch": "2.11.0+cpu",
+  "device": "cpu",
+  "epochs": 2,
+  "training_questions": 18,
+  "training_triplets": 144,
+  "trainable_parameters": 1922689,
+  "trainable_names": [
+    "classifier.dense.weight",
+    "classifier.dense.bias",
+    "classifier.out_proj.weight",
+    "classifier.out_proj.bias",
+    "roberta.encoder.layer.11.attention.self.query.weight",
+    "roberta.encoder.layer.11.attention.self.query.bias",
+    "roberta.encoder.layer.11.attention.self.key.weight",
+    "roberta.encoder.layer.11.attention.self.key.bias",
+    "roberta.encoder.layer.11.attention.self.value.weight",
+    "roberta.encoder.layer.11.attention.self.value.bias",
+    "roberta.encoder.layer.11.attention.output.dense.weight",
+    "roberta.encoder.layer.11.attention.output.dense.bias",
+    "roberta.encoder.layer.11.attention.output.LayerNorm.weight",
+    "roberta.encoder.layer.11.attention.output.LayerNorm.bias",
+    "roberta.encoder.layer.11.intermediate.dense.weight",
+    "roberta.encoder.layer.11.intermediate.dense.bias",
+    "roberta.encoder.layer.11.output.dense.weight",
+    "roberta.encoder.layer.11.output.dense.bias",
+    "roberta.encoder.layer.11.output.LayerNorm.weight",
+    "roberta.encoder.layer.11.output.LayerNorm.bias"
+  ],
+  "training_weight_hash_before": "e67d90c416cc4682746be990f45845f30c04b279ab73bbc0ab1f7afaffe34d91",
+  "training_weight_hash_after": "955deecb16d3769677319912f29420dae5a09305a2cce8f49c7a3493cc471990",
+  "best_epoch_selected_on_validation_only": 1,
+  "history": [
+    {
+      "epoch": 1,
+      "mean_loss": 0.008099733889600379,
+      "validation": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "mrr_at_10": 1.0,
+        "cases": [
+          {
+            "query_id": "Q2981-1",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-2",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-3",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-1",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-2",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-3",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 0.018880992666969593,
+      "validation": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "mrr_at_10": 1.0,
+        "cases": [
+          {
+            "query_id": "Q2981-1",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-2",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-3",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-1",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-2",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-3",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      }
+    }
+  ],
+  "comparisons": {
+    "validation": {
+      "bm25": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9384882922619097,
+        "mrr_at_10": 0.9166666666666666,
+        "cases": [
+          {
+            "query_id": "Q2981-1",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-2",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-3",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-1",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6309297535714575,
+            "mrr_at_10": 0.5
+          },
+          {
+            "query_id": "Q187840-2",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-3",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      },
+      "original_reranker": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "mrr_at_10": 1.0,
+        "cases": [
+          {
+            "query_id": "Q2981-1",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-2",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-3",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-1",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-2",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-3",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      },
+      "adapted_reranker": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 1.0,
+        "mrr_at_10": 1.0,
+        "cases": [
+          {
+            "query_id": "Q2981-1",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-2",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q2981-3",
+            "ranking": [
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-1",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-2",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q187840-3",
+            "ranking": [
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:bf08767bc4e6",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:5052b843faed",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:f6e65ffc7b34",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:b51ad107155b",
+              "wikipedia:Q187840:240044545:eb71ac515abf7e2e:8c8bc8aed18e",
+              "wikipedia:Q2981:240334275:1d0527fcc44fd932:bd84f7b51ce4"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      }
+    },
+    "test": {
+      "bm25": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9384882922619097,
+        "mrr_at_10": 0.9166666666666666,
+        "cases": [
+          {
+            "query_id": "Q188856-1",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q188856-2",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q188856-3",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q193193-1",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q193193-2",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6309297535714575,
+            "mrr_at_10": 0.5
+          },
+          {
+            "query_id": "Q193193-3",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      },
+      "original_reranker": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9384882922619097,
+        "mrr_at_10": 0.9166666666666666,
+        "cases": [
+          {
+            "query_id": "Q188856-1",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q188856-2",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q188856-3",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q193193-1",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q193193-2",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6309297535714575,
+            "mrr_at_10": 0.5
+          },
+          {
+            "query_id": "Q193193-3",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      },
+      "adapted_reranker": {
+        "questions": 6,
+        "recall_at_5": 1.0,
+        "ndcg_at_5": 0.9384882922619097,
+        "mrr_at_10": 0.9166666666666666,
+        "cases": [
+          {
+            "query_id": "Q188856-1",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q188856-2",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q188856-3",
+            "ranking": [
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q193193-1",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          },
+          {
+            "query_id": "Q193193-2",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 0.6309297535714575,
+            "mrr_at_10": 0.5
+          },
+          {
+            "query_id": "Q193193-3",
+            "ranking": [
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:d5f9c3654146",
+              "wikipedia:Q193193:240331382:23f3eb82e979ef85:933c1ae3d98c",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:fb2187ebce62",
+              "wikipedia:Q188856:239973087:dfe044f7402c12fa:88d3c963c035"
+            ],
+            "recall_at_5": 1.0,
+            "ndcg_at_5": 1.0,
+            "mrr_at_10": 1.0
+          }
+        ]
+      }
+    }
+  },
+  "total_seconds": 93.67351770005189,
+  "deployed_in_application": false,
+  "limitations": [
+    "Small pilot from existing development annotations, not the 800–1500 verified triplets in the course example.",
+    "Monument and original-document splits are disjoint; candidate pools are small and separate by split.",
+    "Partial relevance annotations; retrieval scores do not certify answer truth."
+  ],
+  "dataset_manifest_sha256": "d090e618adebd5e41578ef30f349801806f85089c90a4f936c789a044dc0e6d5"
+}

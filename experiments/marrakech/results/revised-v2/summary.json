@@ -1,0 +1,15 @@
+{
+  "stage": "revised-v2",
+  "real_local_model": true,
+  "cases_completed": 21,
+  "cases_expected": 21,
+  "errors": 0,
+  "reference_failures": 0,
+  "model_calls": 18,
+  "status_target_matches": 12,
+  "median_seconds": 8.478072399972007,
+  "p95_seconds": 14.741289500030689,
+  "server_left_running": false,
+  "semantic_review_complete": false,
+  "dataset": "development controls; cannot estimate general accuracy"
+}

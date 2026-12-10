@@ -1,0 +1,47 @@
+{
+  "policy_sha256": "5ecae666f780625c2981f80972f248f3e2c120d4f1188058b0b7471a71ec6798",
+  "rule": {
+    "reject_all": false,
+    "minimum_similarity": 0.8,
+    "minimum_gap": 0.175
+  },
+  "calibration": {
+    "cases": 6,
+    "known_cases": 3,
+    "unknown_cases": 3,
+    "proposals": 2,
+    "correct_proposals": 2,
+    "wrong_proposals": 0,
+    "empirical_precision_among_proposals": 1.0,
+    "known_correct_proposal_rate": 0.6666666666666666,
+    "known_abstentions": 1,
+    "unknown_false_proposals": 0,
+    "unknown_false_proposal_rate": 0.0,
+    "outside_false_proposals": 0,
+    "ambiguous_false_proposals": 0
+  },
+  "heldout": {
+    "cases": 9,
+    "known_cases": 6,
+    "unknown_cases": 3,
+    "proposals": 2,
+    "correct_proposals": 2,
+    "wrong_proposals": 0,
+    "empirical_precision_among_proposals": 1.0,
+    "known_correct_proposal_rate": 0.3333333333333333,
+    "known_abstentions": 4,
+    "unknown_false_proposals": 0,
+    "unknown_false_proposal_rate": 0.0,
+    "outside_false_proposals": 0,
+    "ambiguous_false_proposals": 0
+  },
+  "rule_frozen_before_heldout_inference": true,
+  "dataset_sha256": "b926833648cccf087393c23b74f50a573551c720cc35cc6e28d87620c35e142c",
+  "implementation_sha256": "3da71ffc1847e0368ea262605aa4e5c07ca6b225b7c86007f962345ecdc03afd",
+  "scope": "DINOv2 uniquement, choix explicite de Marrakech, petit pilote non représentatif.",
+  "outside_subject_overlap": [
+    "Palais El Badi",
+    "Mosquée de la Kasbah"
+  ],
+  "application_admission": "evaluation_only"
+}

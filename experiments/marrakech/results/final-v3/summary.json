@@ -1,0 +1,16 @@
+{
+  "stage": "final-v3",
+  "real_local_model": true,
+  "cases_completed": 21,
+  "cases_expected": 21,
+  "errors": 0,
+  "reference_failures": 0,
+  "model_calls": 18,
+  "status_target_matches": 19,
+  "median_seconds": 6.443191000027582,
+  "p95_seconds": 8.28012160002254,
+  "server_left_running": false,
+  "semantic_review_complete": false,
+  "extra_checks": 6,
+  "dataset": "development controls; cannot estimate general accuracy"
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "n04",
+  "site_id": null,
+  "question": "Qui a construit ce monument ?",
+  "relevant_claim_ids": [],
+  "expected_answer_fr": "Quel monument souhaites-tu préciser ?",
+  "expected_status": "needs_clarification",
+  "generation_format": "verified_source_spans_v3_reviewed",
+  "result": {
+    "question": "Qui a construit ce monument ?",
+    "status": "needs_clarification",
+    "message": "De quel monument parlez-vous ? Écrivez son nom dans la question (par exemple : « Qui a conçu le Panthéon de Paris ? »), choisissez un monument ou reprenez explicitement le dernier lieu exploré.",
+    "tool_trace": [],
+    "model_called": false
+  },
+  "annotated_evidence_coverage": null,
+  "wall_seconds": 0.0005237999721430242
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "utc": "2026-12-03T15:47:20.007107+00:00",
+    "phase": "generation_ready",
+    "startup_seconds": 4.1132145000156015,
+    "embedding_cpu": false,
+    "generation_vision": false
+  },
+  {
+    "utc": "2026-12-03T15:49:14.516120+00:00",
+    "phase": "managed_process_stopped",
+    "port": 8080
+  }
+]
